@@ -1,0 +1,5 @@
+{
+  "system": "B",
+  "role": "two_workers_coordinator",
+  "shared_config": "configs/study/experiment.json"
+}

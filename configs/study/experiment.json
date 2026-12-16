@@ -1,0 +1,16 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "temperature": 0.7,
+  "threads": 4,
+  "max_input_tokens": 4096,
+  "ceiling": {
+    "calls": 6,
+    "tokens": 20000,
+    "seconds": 60
+  },
+  "repair": true,
+  "seed": 20261216,
+  "target_false_alarm_rate": 0.1,
+  "dtype": "bfloat16"
+}

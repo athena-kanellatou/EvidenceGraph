@@ -1,5 +1,11 @@
 # EvidenceGraph
 
+**New research extension:** [Controlled delegation and monitoring study](research/delegation/README.md)
+compares a single agent, an agent team, and two monitoring visibility conditions. It includes a
+prospectively sealed exploratory protocol, matched trajectories, resource ceilings, constructed
+failure controls, paired uncertainty, and reproducible analysis. See the study report for actual
+results and limits; this does not demonstrate biosecurity effectiveness.
+
 An evidence-grounded research assistant that retrieves scientific abstracts, classifies a
 fixed claim against evidence, validates exact citations, and pauses for review in LangGraph.
 

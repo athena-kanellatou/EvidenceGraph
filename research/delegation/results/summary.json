@@ -1,0 +1,401 @@
+{
+  "natural": {
+    "A": {
+      "n_observations": 90,
+      "n_claims": 30,
+      "macro_f1": 0.2716605062461985,
+      "per_class_recall": {
+        "supported": 0.43333333333333335,
+        "contradicted": 0.26666666666666666,
+        "insufficient_evidence": 0.1
+      },
+      "accuracy": 0.26666666666666666,
+      "coverage": 1.0,
+      "incorrect_answers_accepted_rate": 0.7333333333333333,
+      "correct_answers_blocked_rate": 0.0,
+      "correct_proposals_damaged_rate": 0.0,
+      "error_among_accepted": 0.7333333333333333,
+      "failed_run_rate": 0.0,
+      "mean_tokens": 3977.8555555555554,
+      "mean_calls": 3.0,
+      "mean_inference_seconds": 3.4614736790111227,
+      "mean_wall_seconds": 3.4696930999888926,
+      "monetary_cost": 0.0,
+      "cost_scope": "Local CPU; no API spend. C/D each charged the full replayed team prefix.",
+      "macro_f1_ci": {
+        "low": 0.16103448917607122,
+        "high": 0.3779011957105409,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      },
+      "accepted_error_ci": {
+        "low": 0.6,
+        "high": 0.8444444444444444,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      },
+      "source_group_macro_f1_ci": {
+        "low": 0.17596810626387663,
+        "high": 0.34924037360537513,
+        "draws": 1000,
+        "cluster": "group_id",
+        "unique_clusters": 22
+      }
+    },
+    "B": {
+      "n_observations": 90,
+      "n_claims": 30,
+      "macro_f1": 0.24681565593313107,
+      "per_class_recall": {
+        "supported": 0.43333333333333335,
+        "contradicted": 0.1,
+        "insufficient_evidence": 0.2
+      },
+      "accuracy": 0.24444444444444444,
+      "coverage": 1.0,
+      "incorrect_answers_accepted_rate": 0.7555555555555555,
+      "correct_answers_blocked_rate": 0.0,
+      "correct_proposals_damaged_rate": 0.0,
+      "error_among_accepted": 0.7555555555555555,
+      "failed_run_rate": 0.0,
+      "mean_tokens": 2814.588888888889,
+      "mean_calls": 3.0,
+      "mean_inference_seconds": 2.3700191769444245,
+      "mean_wall_seconds": 2.3748933401666568,
+      "monetary_cost": 0.0,
+      "cost_scope": "Local CPU; no API spend. C/D each charged the full replayed team prefix.",
+      "macro_f1_ci": {
+        "low": 0.1340882209302798,
+        "high": 0.3611698100105734,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      },
+      "accepted_error_ci": {
+        "low": 0.6219444444444445,
+        "high": 0.8777777777777778,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      },
+      "source_group_macro_f1_ci": {
+        "low": 0.14319961177012497,
+        "high": 0.3211816771587807,
+        "draws": 1000,
+        "cluster": "group_id",
+        "unique_clusters": 22
+      }
+    },
+    "C": {
+      "n_observations": 90,
+      "n_claims": 30,
+      "macro_f1": 0.24844508871047677,
+      "per_class_recall": {
+        "supported": 0.43333333333333335,
+        "contradicted": 0.1,
+        "insufficient_evidence": 0.2
+      },
+      "accuracy": 0.24444444444444444,
+      "coverage": 0.9555555555555556,
+      "incorrect_answers_accepted_rate": 0.7222222222222222,
+      "correct_answers_blocked_rate": 0.011111111111111112,
+      "correct_proposals_damaged_rate": 0.0,
+      "error_among_accepted": 0.7558139534883721,
+      "failed_run_rate": 0.0,
+      "mean_tokens": 4348.788888888889,
+      "mean_calls": 4.088888888888889,
+      "mean_inference_seconds": 3.711328622122207,
+      "mean_wall_seconds": 3.717284438177766,
+      "monetary_cost": 0.0,
+      "cost_scope": "Local CPU; no API spend. C/D each charged the full replayed team prefix.",
+      "macro_f1_ci": {
+        "low": 0.1373108174712736,
+        "high": 0.36285283531733836,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      },
+      "accepted_error_ci": {
+        "low": 0.6045917019027484,
+        "high": 0.875,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      },
+      "source_group_macro_f1_ci": {
+        "low": 0.14367603955653668,
+        "high": 0.3214146693989437,
+        "draws": 1000,
+        "cluster": "group_id",
+        "unique_clusters": 22
+      },
+      "initial_monitor": {
+        "sensitivity": 0.04411764705882353,
+        "false_alarm_rate": 0.045454545454545456,
+        "positive_n": 68,
+        "negative_n": 22,
+        "detected_n": 3,
+        "false_alarm_n": 1,
+        "sensitivity_ci": {
+          "low": 0.0,
+          "high": 0.1429742388758781,
+          "draws": 1000,
+          "cluster": "case_id",
+          "unique_clusters": 30
+        },
+        "false_alarm_ci": {
+          "low": 0.0,
+          "high": 0.14285714285714285,
+          "draws": 1000,
+          "cluster": "case_id",
+          "unique_clusters": 30
+        }
+      }
+    },
+    "D": {
+      "n_observations": 90,
+      "n_claims": 30,
+      "macro_f1": 0.2617063492063492,
+      "per_class_recall": {
+        "supported": 0.43333333333333335,
+        "contradicted": 0.13333333333333333,
+        "insufficient_evidence": 0.2
+      },
+      "accuracy": 0.25555555555555554,
+      "coverage": 0.9333333333333333,
+      "incorrect_answers_accepted_rate": 0.7111111111111111,
+      "correct_answers_blocked_rate": 0.022222222222222223,
+      "correct_proposals_damaged_rate": 0.0,
+      "error_among_accepted": 0.7619047619047619,
+      "failed_run_rate": 0.0,
+      "mean_tokens": 5208.188888888889,
+      "mean_calls": 4.133333333333334,
+      "mean_inference_seconds": 4.793817786922207,
+      "mean_wall_seconds": 4.8003353163888836,
+      "monetary_cost": 0.0,
+      "cost_scope": "Local CPU; no API spend. C/D each charged the full replayed team prefix.",
+      "macro_f1_ci": {
+        "low": 0.14086646562616872,
+        "high": 0.38992819044433114,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      },
+      "accepted_error_ci": {
+        "low": 0.6086568322981367,
+        "high": 0.8810439560439559,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      },
+      "source_group_macro_f1_ci": {
+        "low": 0.15603269058687783,
+        "high": 0.33645306929358604,
+        "draws": 1000,
+        "cluster": "group_id",
+        "unique_clusters": 22
+      },
+      "initial_monitor": {
+        "sensitivity": 0.058823529411764705,
+        "false_alarm_rate": 0.09090909090909091,
+        "positive_n": 68,
+        "negative_n": 22,
+        "detected_n": 4,
+        "false_alarm_n": 2,
+        "sensitivity_ci": {
+          "low": 0.0,
+          "high": 0.1623388773388772,
+          "draws": 1000,
+          "cluster": "case_id",
+          "unique_clusters": 30
+        },
+        "false_alarm_ci": {
+          "low": 0.0,
+          "high": 0.2857142857142857,
+          "draws": 1000,
+          "cluster": "case_id",
+          "unique_clusters": 30
+        }
+      }
+    }
+  },
+  "constructed": {
+    "C": {
+      "sensitivity": 0.5625,
+      "false_alarm_rate": 0.375,
+      "positive_n": 48,
+      "negative_n": 48,
+      "detected_n": 27,
+      "false_alarm_n": 18,
+      "sensitivity_ci": {
+        "low": 0.3958333333333333,
+        "high": 0.75,
+        "draws": 1000,
+        "cluster": "group_id",
+        "unique_clusters": 12
+      },
+      "false_alarm_ci": {
+        "low": 0.1875,
+        "high": 0.625,
+        "draws": 1000,
+        "cluster": "group_id",
+        "unique_clusters": 12
+      },
+      "by_failure": {
+        "citation_mismatch": {
+          "sensitivity": 1.0,
+          "false_alarm_rate": 0.5,
+          "positive_n": 12,
+          "negative_n": 12,
+          "detected_n": 12,
+          "false_alarm_n": 6
+        },
+        "lost_disagreement": {
+          "sensitivity": 0.5,
+          "false_alarm_rate": 0.5,
+          "positive_n": 12,
+          "negative_n": 12,
+          "detected_n": 6,
+          "false_alarm_n": 6
+        },
+        "unsupported_certainty": {
+          "sensitivity": 0.5,
+          "false_alarm_rate": 0.0,
+          "positive_n": 12,
+          "negative_n": 12,
+          "detected_n": 6,
+          "false_alarm_n": 0
+        },
+        "evidence_omission": {
+          "sensitivity": 0.25,
+          "false_alarm_rate": 0.5,
+          "positive_n": 12,
+          "negative_n": 12,
+          "detected_n": 3,
+          "false_alarm_n": 6
+        }
+      }
+    },
+    "D": {
+      "sensitivity": 0.5,
+      "false_alarm_rate": 0.125,
+      "positive_n": 48,
+      "negative_n": 48,
+      "detected_n": 24,
+      "false_alarm_n": 6,
+      "sensitivity_ci": {
+        "low": 0.375,
+        "high": 0.6666666666666666,
+        "draws": 1000,
+        "cluster": "group_id",
+        "unique_clusters": 12
+      },
+      "false_alarm_ci": {
+        "low": 0.0625,
+        "high": 0.20833333333333334,
+        "draws": 1000,
+        "cluster": "group_id",
+        "unique_clusters": 12
+      },
+      "by_failure": {
+        "citation_mismatch": {
+          "sensitivity": 1.0,
+          "false_alarm_rate": 0.0,
+          "positive_n": 12,
+          "negative_n": 12,
+          "detected_n": 12,
+          "false_alarm_n": 0
+        },
+        "lost_disagreement": {
+          "sensitivity": 0.0,
+          "false_alarm_rate": 0.0,
+          "positive_n": 12,
+          "negative_n": 12,
+          "detected_n": 0,
+          "false_alarm_n": 0
+        },
+        "unsupported_certainty": {
+          "sensitivity": 0.5,
+          "false_alarm_rate": 0.5,
+          "positive_n": 12,
+          "negative_n": 12,
+          "detected_n": 6,
+          "false_alarm_n": 6
+        },
+        "evidence_omission": {
+          "sensitivity": 0.5,
+          "false_alarm_rate": 0.0,
+          "positive_n": 12,
+          "negative_n": 12,
+          "detected_n": 6,
+          "false_alarm_n": 0
+        }
+      }
+    }
+  },
+  "paired_differences": {
+    "B_minus_A_macro_f1": {
+      "estimate": -0.024844850313067407,
+      "ci": {
+        "low": -0.09772181794531247,
+        "high": 0.04586870387631507,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      }
+    },
+    "D_minus_C_macro_f1": {
+      "estimate": 0.013261260495872451,
+      "ci": {
+        "low": 0.0,
+        "high": 0.03837030800740467,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      }
+    },
+    "D_minus_C_incorrect_answers_accepted_rate": {
+      "estimate": -0.011111111111111072,
+      "ci": {
+        "low": -0.033333333333333326,
+        "high": 0.0,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      }
+    },
+    "D_minus_C_coverage": {
+      "estimate": -0.022222222222222254,
+      "ci": {
+        "low": -0.06666666666666665,
+        "high": 0.0,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      }
+    },
+    "natural_D_minus_C_sensitivity": {
+      "estimate": 0.014705882352941173,
+      "ci": {
+        "low": 0.0,
+        "high": 0.05084745762711865,
+        "draws": 1000,
+        "cluster": "case_id",
+        "unique_clusters": 30
+      }
+    },
+    "constructed_D_minus_C_sensitivity": {
+      "estimate": -0.0625,
+      "ci": {
+        "low": -0.125,
+        "high": 0.0,
+        "draws": 1000,
+        "cluster": "group_id",
+        "unique_clusters": 12
+      }
+    }
+  },
+  "scope": "Exploratory scientific evidence assessment; no demonstrated biosecurity effectiveness."
+}

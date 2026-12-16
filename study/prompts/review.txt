@@ -1,0 +1,1 @@
+Independently review the previous assessment of the scientific claim against all supplied candidate abstracts. Correct unsupported conclusions, wrong-paper references, missed negations, and hidden disagreement. Do not assume the previous assessment is correct. Select the most defensible label and disagreement flag. Reply with exactly the option letter. Do not output reasoning.

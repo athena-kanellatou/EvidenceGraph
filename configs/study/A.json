@@ -1,0 +1,5 @@
+{
+  "system": "A",
+  "role": "single_three_pass",
+  "shared_config": "configs/study/experiment.json"
+}
