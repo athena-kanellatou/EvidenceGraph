@@ -1,0 +1,5 @@
+{
+  "system": "C",
+  "role": "team_final_answer_monitor",
+  "shared_config": "configs/study/experiment.json"
+}

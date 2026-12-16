@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-16T14:28:48.488381+00:00",
+  "backend": "local",
+  "natural": "0c4950d57344e63ab97523cf6e040f199eb5d772ea6f216b8c04c2baaa905759",
+  "constructed": "d834d8058908fefc46ab81197066afaca5cbe84d58343c9c5cc8337e02cc40a4",
+  "thresholds_sha256": "3c6e46fbe39e6bd7f3f39a1674092482a6701e37babe477a44bb4d4f6a22558c",
+  "status": "Local prospective seal; exploratory reused dataset, not external preregistration."
+}
