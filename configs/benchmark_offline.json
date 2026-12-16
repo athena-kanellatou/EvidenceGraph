@@ -1,0 +1,8 @@
+{
+  "systems": [
+    {"name": "lexical_direct", "backend": "lexical", "mode": "direct"},
+    {"name": "lexical_k1", "backend": "lexical", "mode": "retrieval", "depth": 1},
+    {"name": "lexical_k3", "backend": "lexical", "mode": "retrieval", "depth": 3}
+  ]
+}
+

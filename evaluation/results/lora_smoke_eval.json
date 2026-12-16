@@ -1,0 +1,50 @@
+{
+  "n": 4,
+  "config": {
+    "checkpoint": "models/extractor-lora-smoke",
+    "data": "data/processed/test.jsonl",
+    "out": "evaluation/results/lora_smoke_eval.json",
+    "limit": 4,
+    "max_new_tokens": 512,
+    "threads": 4
+  },
+  "data_sha256": "db55b22d36e01951c5cf93d97141582d1ce5c2a0e8103cf466dbcef4da1ef2ac",
+  "json_valid_rate": 0.0,
+  "attribution": {
+    "n": 2,
+    "citation_integrity_rate": 0.0,
+    "gold_span_overlap_precision": 0.0,
+    "gold_span_overlap_recall": 0.0,
+    "note": "Span overlap is a permissive proxy, not semantic entailment; whole abstracts inflate it."
+  },
+  "records": [
+    {
+      "id": "1:31715818",
+      "json_valid": false,
+      "citation_integrity_valid": false,
+      "predicted_spans": [],
+      "error": "4 validation errors for Extraction\nclaim\n  Extra inputs are not permitted [type=extra_forbidden, input_value='0-dimensional biomateria...w inductive properties.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden\nsource_id\n  Extra inputs are not permitted [type=extra_forbidden, input_value='31715818', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden\ntext\n  Extra inputs are not permitted [type=extra_forbidden, input_value='Nanotechnologies are eme...ing their cytotoxicity.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden\npassages\n  Field required [type=missing, input_value={'claim': '0-dimensional ...ng their cytotoxicity.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing"
+    },
+    {
+      "id": "3:14717500",
+      "json_valid": false,
+      "citation_integrity_valid": false,
+      "predicted_spans": [],
+      "error": "3 validation errors for Extraction\nsource_id\n  Extra inputs are not permitted [type=extra_forbidden, input_value='14717500', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden\ntext\n  Extra inputs are not permitted [type=extra_forbidden, input_value='Genome-wide association ...low up of GWAS signals.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden\npassages\n  Field required [type=missing, input_value={'source_id': '14717500',...ow up of GWAS signals.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing"
+    },
+    {
+      "id": "5:13734012",
+      "json_valid": false,
+      "citation_integrity_valid": false,
+      "predicted_spans": [],
+      "error": "4 validation errors for Extraction\nclaim\n  Extra inputs are not permitted [type=extra_forbidden, input_value='1/2000 in UK have abnormal PrP positivity.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden\nsource_id\n  Extra inputs are not permitted [type=extra_forbidden, input_value='13734012', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden\ntext\n  Extra inputs are not permitted [type=extra_forbidden, input_value='OBJECTIVES To carry out ...f surgical instruments.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden\npassages\n  Field required [type=missing, input_value={'claim': '1/2000 in UK h... surgical instruments.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing"
+    },
+    {
+      "id": "13:1606628",
+      "json_valid": false,
+      "citation_integrity_valid": false,
+      "predicted_spans": [],
+      "error": "1 validation error for Extraction\n  Invalid JSON: EOF while parsing a string at line 3 column 1564 [type=json_invalid, input_value='{\\n  \"source_id\": \"16066...of underweight children', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid"
+    }
+  ]
+}

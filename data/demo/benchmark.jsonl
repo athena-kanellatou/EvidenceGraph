@@ -1,0 +1,3 @@
+{"id": "demo-1", "claim": "Attention training improved attention scores in adults.", "label": "supported", "gold_spans": [{"source_id": "DEMO:1", "start": 0, "end": 128}]}
+{"id": "demo-2", "claim": "Memory training improved memory scores in adults.", "label": "contradicted", "gold_spans": [{"source_id": "DEMO:2", "start": 0, "end": 103}]}
+{"id": "demo-3", "claim": "A sleep intervention improves memory scores.", "label": "insufficient_evidence", "gold_spans": []}

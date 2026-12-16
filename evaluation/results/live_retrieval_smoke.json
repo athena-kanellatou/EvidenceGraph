@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "error_type": "HTTPStatusError",
+  "error": "Server error '503 Service Unavailable' for url 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28attention+training+randomized+trial%29+AND+OPEN_ACCESS%3AY&format=json&resultType=core&pageSize=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+}

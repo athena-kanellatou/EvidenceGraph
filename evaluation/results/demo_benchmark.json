@@ -1,0 +1,522 @@
+{
+  "status": "measured",
+  "data_sha256": "ed24b50e9503b25df2be42ad3a97a552795b2b31583b4a2d924218a46fc179a8",
+  "corpus_sha256": "85fb43a5380fefbd31d684bbd3c71d5dc865f4a6236086efe885e0b7d831fb2f",
+  "systems": [
+    {
+      "system": {
+        "name": "lexical_direct",
+        "backend": "lexical",
+        "mode": "direct"
+      },
+      "n": 3,
+      "valid_outputs": 3,
+      "malformed_output_rate": 0.0,
+      "records": [
+        {
+          "id": "demo-1",
+          "gold": "supported",
+          "retrieved_ids": [],
+          "prediction": {
+            "label": "insufficient_evidence",
+            "probabilities": [
+              0.2,
+              0.2,
+              0.6
+            ]
+          },
+          "predicted_spans": [],
+          "citation_errors": [],
+          "citation_integrity_valid": true,
+          "status": "ok",
+          "seconds": 0.00042378500029371935
+        },
+        {
+          "id": "demo-2",
+          "gold": "contradicted",
+          "retrieved_ids": [],
+          "prediction": {
+            "label": "insufficient_evidence",
+            "probabilities": [
+              0.2,
+              0.2,
+              0.6
+            ]
+          },
+          "predicted_spans": [],
+          "citation_errors": [],
+          "citation_integrity_valid": true,
+          "status": "ok",
+          "seconds": 5.73060001443082e-05
+        },
+        {
+          "id": "demo-3",
+          "gold": "insufficient_evidence",
+          "retrieved_ids": [],
+          "prediction": {
+            "label": "insufficient_evidence",
+            "probabilities": [
+              0.2,
+              0.2,
+              0.6
+            ]
+          },
+          "predicted_spans": [],
+          "citation_errors": [],
+          "citation_integrity_valid": true,
+          "status": "ok",
+          "seconds": 3.8206999761314364e-05
+        }
+      ],
+      "classification_valid_outputs_only": {
+        "n": 3,
+        "label_order": [
+          "supported",
+          "contradicted",
+          "insufficient_evidence"
+        ],
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "per_class": {
+          "supported": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "contradicted": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "insufficient_evidence": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1-score": 0.5,
+            "support": 1.0
+          },
+          "accuracy": 0.3333333333333333,
+          "macro avg": {
+            "precision": 0.1111111111111111,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.16666666666666666,
+            "support": 3.0
+          },
+          "weighted avg": {
+            "precision": 0.1111111111111111,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.16666666666666666,
+            "support": 3.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "ece_10_bins": 0.26666666666666666,
+        "brier_multiclass": 0.7733333333333334,
+        "calibration_note": "Raw model probabilities; ECE is descriptive, not calibrated certainty."
+      },
+      "attribution": {
+        "n": 2,
+        "citation_integrity_rate": 1.0,
+        "gold_span_overlap_precision": 0.0,
+        "gold_span_overlap_recall": 0.0,
+        "note": "Span overlap is a permissive proxy, not semantic entailment; whole abstracts inflate it."
+      },
+      "joint_label_and_gold_attribution_success_rate": 0.3333333333333333
+    },
+    {
+      "system": {
+        "name": "lexical_k1",
+        "backend": "lexical",
+        "mode": "retrieval",
+        "depth": 1
+      },
+      "n": 3,
+      "valid_outputs": 3,
+      "malformed_output_rate": 0.0,
+      "records": [
+        {
+          "id": "demo-1",
+          "gold": "supported",
+          "retrieved_ids": [
+            "DEMO:1"
+          ],
+          "prediction": {
+            "label": "supported",
+            "probabilities": [
+              0.55,
+              0.15,
+              0.3
+            ]
+          },
+          "predicted_spans": [
+            {
+              "source_id": "DEMO:1",
+              "start": 0,
+              "end": 186,
+              "quote": "In a synthetic randomized study of 80 adults, attention training improved attention scores compared with a waiting-list control. This is a fictional example created for software testing."
+            }
+          ],
+          "citation_errors": [],
+          "citation_integrity_valid": true,
+          "status": "ok",
+          "seconds": 0.0018482790001144167
+        },
+        {
+          "id": "demo-2",
+          "gold": "contradicted",
+          "retrieved_ids": [
+            "DEMO:2"
+          ],
+          "prediction": {
+            "label": "contradicted",
+            "probabilities": [
+              0.15,
+              0.55,
+              0.3
+            ]
+          },
+          "predicted_spans": [
+            {
+              "source_id": "DEMO:2",
+              "start": 0,
+              "end": 161,
+              "quote": "In a synthetic trial of 60 adults, memory training did not improve memory scores compared with placebo. This is a fictional example created for software testing."
+            }
+          ],
+          "citation_errors": [],
+          "citation_integrity_valid": true,
+          "status": "ok",
+          "seconds": 0.0011567639999157109
+        },
+        {
+          "id": "demo-3",
+          "gold": "insufficient_evidence",
+          "retrieved_ids": [
+            "DEMO:3"
+          ],
+          "prediction": {
+            "label": "contradicted",
+            "probabilities": [
+              0.15,
+              0.55,
+              0.3
+            ]
+          },
+          "predicted_spans": [
+            {
+              "source_id": "DEMO:3",
+              "start": 0,
+              "end": 200,
+              "quote": "A synthetic observational study reported an association between sleep duration and memory scores. The study did not test a sleep intervention. This is a fictional example created for software testing."
+            }
+          ],
+          "citation_errors": [],
+          "citation_integrity_valid": true,
+          "status": "ok",
+          "seconds": 0.0010120570000253792
+        }
+      ],
+      "classification_valid_outputs_only": {
+        "n": 3,
+        "label_order": [
+          "supported",
+          "contradicted",
+          "insufficient_evidence"
+        ],
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.5555555555555555,
+        "per_class": {
+          "supported": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "contradicted": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+          },
+          "insufficient_evidence": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.6666666666666666,
+          "macro avg": {
+            "precision": 0.5,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.5555555555555555,
+            "support": 3.0
+          },
+          "weighted avg": {
+            "precision": 0.5,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.5555555555555555,
+            "support": 3.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "ece_10_bins": 0.11666666666666659,
+        "brier_multiclass": 0.48166666666666663,
+        "calibration_note": "Raw model probabilities; ECE is descriptive, not calibrated certainty."
+      },
+      "attribution": {
+        "n": 2,
+        "citation_integrity_rate": 1.0,
+        "gold_span_overlap_precision": 1.0,
+        "gold_span_overlap_recall": 1.0,
+        "note": "Span overlap is a permissive proxy, not semantic entailment; whole abstracts inflate it."
+      },
+      "joint_label_and_gold_attribution_success_rate": 0.6666666666666666
+    },
+    {
+      "system": {
+        "name": "lexical_k3",
+        "backend": "lexical",
+        "mode": "retrieval",
+        "depth": 3
+      },
+      "n": 3,
+      "valid_outputs": 3,
+      "malformed_output_rate": 0.0,
+      "records": [
+        {
+          "id": "demo-1",
+          "gold": "supported",
+          "retrieved_ids": [
+            "DEMO:1",
+            "DEMO:2",
+            "DEMO:3"
+          ],
+          "prediction": {
+            "label": "contradicted",
+            "probabilities": [
+              0.15,
+              0.55,
+              0.3
+            ]
+          },
+          "predicted_spans": [
+            {
+              "source_id": "DEMO:1",
+              "start": 0,
+              "end": 186,
+              "quote": "In a synthetic randomized study of 80 adults, attention training improved attention scores compared with a waiting-list control. This is a fictional example created for software testing."
+            },
+            {
+              "source_id": "DEMO:2",
+              "start": 0,
+              "end": 161,
+              "quote": "In a synthetic trial of 60 adults, memory training did not improve memory scores compared with placebo. This is a fictional example created for software testing."
+            },
+            {
+              "source_id": "DEMO:3",
+              "start": 0,
+              "end": 200,
+              "quote": "A synthetic observational study reported an association between sleep duration and memory scores. The study did not test a sleep intervention. This is a fictional example created for software testing."
+            }
+          ],
+          "citation_errors": [],
+          "citation_integrity_valid": true,
+          "status": "ok",
+          "seconds": 0.0011178149998158915
+        },
+        {
+          "id": "demo-2",
+          "gold": "contradicted",
+          "retrieved_ids": [
+            "DEMO:2",
+            "DEMO:1",
+            "DEMO:3"
+          ],
+          "prediction": {
+            "label": "contradicted",
+            "probabilities": [
+              0.15,
+              0.55,
+              0.3
+            ]
+          },
+          "predicted_spans": [
+            {
+              "source_id": "DEMO:2",
+              "start": 0,
+              "end": 161,
+              "quote": "In a synthetic trial of 60 adults, memory training did not improve memory scores compared with placebo. This is a fictional example created for software testing."
+            },
+            {
+              "source_id": "DEMO:1",
+              "start": 0,
+              "end": 186,
+              "quote": "In a synthetic randomized study of 80 adults, attention training improved attention scores compared with a waiting-list control. This is a fictional example created for software testing."
+            },
+            {
+              "source_id": "DEMO:3",
+              "start": 0,
+              "end": 200,
+              "quote": "A synthetic observational study reported an association between sleep duration and memory scores. The study did not test a sleep intervention. This is a fictional example created for software testing."
+            }
+          ],
+          "citation_errors": [],
+          "citation_integrity_valid": true,
+          "status": "ok",
+          "seconds": 0.001042632999997295
+        },
+        {
+          "id": "demo-3",
+          "gold": "insufficient_evidence",
+          "retrieved_ids": [
+            "DEMO:3",
+            "DEMO:2",
+            "DEMO:1"
+          ],
+          "prediction": {
+            "label": "contradicted",
+            "probabilities": [
+              0.15,
+              0.55,
+              0.3
+            ]
+          },
+          "predicted_spans": [
+            {
+              "source_id": "DEMO:3",
+              "start": 0,
+              "end": 200,
+              "quote": "A synthetic observational study reported an association between sleep duration and memory scores. The study did not test a sleep intervention. This is a fictional example created for software testing."
+            },
+            {
+              "source_id": "DEMO:2",
+              "start": 0,
+              "end": 161,
+              "quote": "In a synthetic trial of 60 adults, memory training did not improve memory scores compared with placebo. This is a fictional example created for software testing."
+            },
+            {
+              "source_id": "DEMO:1",
+              "start": 0,
+              "end": 186,
+              "quote": "In a synthetic randomized study of 80 adults, attention training improved attention scores compared with a waiting-list control. This is a fictional example created for software testing."
+            }
+          ],
+          "citation_errors": [],
+          "citation_integrity_valid": true,
+          "status": "ok",
+          "seconds": 0.0010656770000423421
+        }
+      ],
+      "classification_valid_outputs_only": {
+        "n": 3,
+        "label_order": [
+          "supported",
+          "contradicted",
+          "insufficient_evidence"
+        ],
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "per_class": {
+          "supported": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "contradicted": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1-score": 0.5,
+            "support": 1.0
+          },
+          "insufficient_evidence": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "accuracy": 0.3333333333333333,
+          "macro avg": {
+            "precision": 0.1111111111111111,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.16666666666666666,
+            "support": 3.0
+          },
+          "weighted avg": {
+            "precision": 0.1111111111111111,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.16666666666666666,
+            "support": 3.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "ece_10_bins": 0.21666666666666673,
+        "brier_multiclass": 0.7483333333333334,
+        "calibration_note": "Raw model probabilities; ECE is descriptive, not calibrated certainty."
+      },
+      "attribution": {
+        "n": 2,
+        "citation_integrity_rate": 1.0,
+        "gold_span_overlap_precision": 0.3333333333333333,
+        "gold_span_overlap_recall": 1.0,
+        "note": "Span overlap is a permissive proxy, not semantic entailment; whole abstracts inflate it."
+      },
+      "joint_label_and_gold_attribution_success_rate": 0.3333333333333333
+    }
+  ],
+  "limitations": [
+    "Synthetic fixtures measure plumbing only when using data/demo.",
+    "Direct mode is closed book; retrieval mode judges supplied evidence. Interpret separately.",
+    "Whole-abstract citations inflate permissive gold-span overlap.",
+    "LLM self-reported probabilities are not calibrated."
+  ]
+}

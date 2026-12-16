@@ -1,0 +1,3372 @@
+[
+  {
+    "id": "1:31715818",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.18048864603042603,
+      0.11057843267917633,
+      0.7089328765869141
+    ]
+  },
+  {
+    "id": "3:14717500",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.19830310344696045,
+      0.10830594599246979,
+      0.693390965461731
+    ]
+  },
+  {
+    "id": "5:13734012",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.19551865756511688,
+      0.12790949642658234,
+      0.6765719056129456
+    ]
+  },
+  {
+    "id": "13:1606628",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3648543655872345,
+      0.25027695298194885,
+      0.3848687410354614
+    ]
+  },
+  {
+    "id": "36:5152028",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.17836594581604004,
+      0.10268720239400864,
+      0.7189468741416931
+    ]
+  },
+  {
+    "id": "36:11705328",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.25361597537994385,
+      0.13024409115314484,
+      0.6161400079727173
+    ]
+  },
+  {
+    "id": "42:18174210",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5367904901504517,
+      0.2509492337703705,
+      0.21226027607917786
+    ]
+  },
+  {
+    "id": "48:13734012",
+    "gold": "contradicted",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3489943742752075,
+      0.2119257003068924,
+      0.4390799403190613
+    ]
+  },
+  {
+    "id": "49:5953485",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4740327000617981,
+      0.18402767181396484,
+      0.34193968772888184
+    ]
+  },
+  {
+    "id": "50:12580014",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3833919167518616,
+      0.17576728761196136,
+      0.44084081053733826
+    ]
+  },
+  {
+    "id": "51:45638119",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5270064473152161,
+      0.3333817720413208,
+      0.13961172103881836
+    ]
+  },
+  {
+    "id": "53:45638119",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5340560078620911,
+      0.32440295815467834,
+      0.1415410041809082
+    ]
+  },
+  {
+    "id": "54:49556906",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5522670745849609,
+      0.2849951684474945,
+      0.16273772716522217
+    ]
+  },
+  {
+    "id": "56:4709641",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5606042742729187,
+      0.28371721506118774,
+      0.15567843616008759
+    ]
+  },
+  {
+    "id": "57:4709641",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5582348704338074,
+      0.28513413667678833,
+      0.1566309928894043
+    ]
+  },
+  {
+    "id": "70:4414547",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5326574444770813,
+      0.26099473237991333,
+      0.20634782314300537
+    ]
+  },
+  {
+    "id": "70:5956380",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5453246235847473,
+      0.27781155705451965,
+      0.17686383426189423
+    ]
+  },
+  {
+    "id": "72:6076903",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1701330691576004,
+      0.09803015738725662,
+      0.7318368554115295
+    ]
+  },
+  {
+    "id": "75:4387784",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.46211692690849304,
+      0.1972064971923828,
+      0.34067660570144653
+    ]
+  },
+  {
+    "id": "94:1215116",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.20514839887619019,
+      0.12198001891374588,
+      0.6728715896606445
+    ]
+  },
+  {
+    "id": "99:18810195",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.2079530954360962,
+      0.10591758787631989,
+      0.6861293315887451
+    ]
+  },
+  {
+    "id": "100:4381486",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5801524519920349,
+      0.2666146159172058,
+      0.1532328575849533
+    ]
+  },
+  {
+    "id": "113:6157837",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5446874499320984,
+      0.29776862263679504,
+      0.15754400193691254
+    ]
+  },
+  {
+    "id": "115:33872649",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5098188519477844,
+      0.3113023340702057,
+      0.17887887358665466
+    ]
+  },
+  {
+    "id": "118:6372244",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5541996955871582,
+      0.2965172231197357,
+      0.14928306639194489
+    ]
+  },
+  {
+    "id": "124:4883040",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5138569474220276,
+      0.3471764028072357,
+      0.1389666497707367
+    ]
+  },
+  {
+    "id": "127:21598000",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.17913267016410828,
+      0.10734197497367859,
+      0.7135253548622131
+    ]
+  },
+  {
+    "id": "128:8290953",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.22520892322063446,
+      0.14482158422470093,
+      0.6299694776535034
+    ]
+  },
+  {
+    "id": "129:27768226",
+    "gold": "contradicted",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.30516114830970764,
+      0.21761280298233032,
+      0.4772261083126068
+    ]
+  },
+  {
+    "id": "130:27768226",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3066168427467346,
+      0.21897223591804504,
+      0.47441092133522034
+    ]
+  },
+  {
+    "id": "132:7975937",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.17382191121578217,
+      0.1026228591799736,
+      0.7235552072525024
+    ]
+  },
+  {
+    "id": "133:6969753",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.2503359317779541,
+      0.1354060024023056,
+      0.6142580509185791
+    ]
+  },
+  {
+    "id": "133:12640810",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5227175354957581,
+      0.23541903495788574,
+      0.2418633997440338
+    ]
+  },
+  {
+    "id": "133:16280642",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.24175868928432465,
+      0.12474842369556427,
+      0.6334928870201111
+    ]
+  },
+  {
+    "id": "133:17934082",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3980901837348938,
+      0.20209473371505737,
+      0.3998151123523712
+    ]
+  },
+  {
+    "id": "133:38485364",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.17897215485572815,
+      0.13065291941165924,
+      0.6903749704360962
+    ]
+  },
+  {
+    "id": "137:26016929",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5160700082778931,
+      0.33014458417892456,
+      0.1537853479385376
+    ]
+  },
+  {
+    "id": "141:6955746",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.17386884987354279,
+      0.11741556972265244,
+      0.708715558052063
+    ]
+  },
+  {
+    "id": "141:14437255",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.43438759446144104,
+      0.25544247031211853,
+      0.31016993522644043
+    ]
+  },
+  {
+    "id": "142:10582939",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5381435751914978,
+      0.32276707887649536,
+      0.13908936083316803
+    ]
+  },
+  {
+    "id": "143:10582939",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5372545719146729,
+      0.32416969537734985,
+      0.1385757327079773
+    ]
+  },
+  {
+    "id": "146:10582939",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5425700545310974,
+      0.3172660768032074,
+      0.14016380906105042
+    ]
+  },
+  {
+    "id": "148:1084345",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5328626036643982,
+      0.3187955915927887,
+      0.14834187924861908
+    ]
+  },
+  {
+    "id": "163:18872233",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.48281052708625793,
+      0.38619256019592285,
+      0.13099685311317444
+    ]
+  },
+  {
+    "id": "171:12670680",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5609612464904785,
+      0.2767638862133026,
+      0.1622748076915741
+    ]
+  },
+  {
+    "id": "179:16322674",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.49405598640441895,
+      0.3591786026954651,
+      0.14676545560359955
+    ]
+  },
+  {
+    "id": "179:17450673",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.497221976518631,
+      0.35947978496551514,
+      0.14329828321933746
+    ]
+  },
+  {
+    "id": "179:23557241",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5003906488418579,
+      0.3525005877017975,
+      0.14710870385169983
+    ]
+  },
+  {
+    "id": "179:27123743",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5112765431404114,
+      0.32697024941444397,
+      0.16175317764282227
+    ]
+  },
+  {
+    "id": "180:16966326",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5552272200584412,
+      0.22473908960819244,
+      0.2200336754322052
+    ]
+  },
+  {
+    "id": "183:12827098",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5591641068458557,
+      0.2745720446109772,
+      0.16626377403736115
+    ]
+  },
+  {
+    "id": "185:18340282",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.508480966091156,
+      0.3446590304374695,
+      0.1468600183725357
+    ]
+  },
+  {
+    "id": "198:2177022",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.28805655241012573,
+      0.15289306640625,
+      0.5590503811836243
+    ]
+  },
+  {
+    "id": "208:13519661",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5484433174133301,
+      0.30388474464416504,
+      0.14767199754714966
+    ]
+  },
+  {
+    "id": "212:22038539",
+    "gold": "contradicted",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.23998582363128662,
+      0.12221996486186981,
+      0.6377942562103271
+    ]
+  },
+  {
+    "id": "213:13625993",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.29775872826576233,
+      0.17455194890499115,
+      0.5276892781257629
+    ]
+  },
+  {
+    "id": "216:21366394",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5712407231330872,
+      0.2637452483177185,
+      0.16501402854919434
+    ]
+  },
+  {
+    "id": "217:21366394",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5733540058135986,
+      0.2675009071826935,
+      0.15914516150951385
+    ]
+  },
+  {
+    "id": "218:21366394",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5713986158370972,
+      0.27108874917030334,
+      0.15751267969608307
+    ]
+  },
+  {
+    "id": "219:21366394",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5664587020874023,
+      0.27043652534484863,
+      0.16310478746891022
+    ]
+  },
+  {
+    "id": "230:3067015",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5622713565826416,
+      0.27038854360580444,
+      0.16734007000923157
+    ]
+  },
+  {
+    "id": "232:10536636",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3817632794380188,
+      0.20541441440582275,
+      0.41282230615615845
+    ]
+  },
+  {
+    "id": "233:4388470",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5507799983024597,
+      0.2895894944667816,
+      0.15963049232959747
+    ]
+  },
+  {
+    "id": "236:4388470",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5536524057388306,
+      0.29238617420196533,
+      0.1539613902568817
+    ]
+  },
+  {
+    "id": "237:4942718",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.4614790678024292,
+      0.20284375548362732,
+      0.3356771171092987
+    ]
+  },
+  {
+    "id": "238:2251426",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5447132587432861,
+      0.2277979850769043,
+      0.22748877108097076
+    ]
+  },
+  {
+    "id": "239:14079881",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.16525045037269592,
+      0.114957794547081,
+      0.7197917103767395
+    ]
+  },
+  {
+    "id": "248:1568684",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5449702143669128,
+      0.2852713465690613,
+      0.1697583645582199
+    ]
+  },
+  {
+    "id": "249:1568684",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5443626642227173,
+      0.28524449467658997,
+      0.17039281129837036
+    ]
+  },
+  {
+    "id": "261:1122279",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5571116209030151,
+      0.265138179063797,
+      0.17775022983551025
+    ]
+  },
+  {
+    "id": "261:10697096",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5448914766311646,
+      0.2776721715927124,
+      0.17743632197380066
+    ]
+  },
+  {
+    "id": "268:970012",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5618923902511597,
+      0.2569010257720947,
+      0.1812066286802292
+    ]
+  },
+  {
+    "id": "269:970012",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5630764365196228,
+      0.2544112503528595,
+      0.18251225352287292
+    ]
+  },
+  {
+    "id": "274:11614737",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5439541339874268,
+      0.3029511570930481,
+      0.15309473872184753
+    ]
+  },
+  {
+    "id": "275:4961038",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4906195402145386,
+      0.21769581735134125,
+      0.29168465733528137
+    ]
+  },
+  {
+    "id": "275:14241418",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5114344954490662,
+      0.2279052585363388,
+      0.2606602609157562
+    ]
+  },
+  {
+    "id": "275:14819804",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5344410538673401,
+      0.22819752991199493,
+      0.2373613864183426
+    ]
+  },
+  {
+    "id": "279:14376683",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5479621887207031,
+      0.20536693930625916,
+      0.2466708868741989
+    ]
+  },
+  {
+    "id": "294:10874408",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.28253212571144104,
+      0.13764505088329315,
+      0.579822838306427
+    ]
+  },
+  {
+    "id": "295:20310709",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5604422092437744,
+      0.26508766412734985,
+      0.17447008192539215
+    ]
+  },
+  {
+    "id": "298:39381118",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5573389530181885,
+      0.2764524817466736,
+      0.16620847582817078
+    ]
+  },
+  {
+    "id": "300:3553087",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.18791143596172333,
+      0.10092119872570038,
+      0.7111672759056091
+    ]
+  },
+  {
+    "id": "303:4388470",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.49543169140815735,
+      0.21752263605594635,
+      0.28704559803009033
+    ]
+  },
+  {
+    "id": "312:6173523",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.22142340242862701,
+      0.12175095826387405,
+      0.6568256616592407
+    ]
+  },
+  {
+    "id": "314:4347374",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5470176339149475,
+      0.23106089234352112,
+      0.22192148864269257
+    ]
+  },
+  {
+    "id": "324:2014909",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.22255903482437134,
+      0.11338387429714203,
+      0.6640571355819702
+    ]
+  },
+  {
+    "id": "327:17997584",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.44448140263557434,
+      0.20259025692939758,
+      0.3529283106327057
+    ]
+  },
+  {
+    "id": "338:23349986",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5191075801849365,
+      0.34282657504081726,
+      0.1380658894777298
+    ]
+  },
+  {
+    "id": "343:5884524",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5247934460639954,
+      0.3277731239795685,
+      0.14743341505527496
+    ]
+  },
+  {
+    "id": "343:7873737",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.544170618057251,
+      0.2959526479244232,
+      0.1598767787218094
+    ]
+  },
+  {
+    "id": "350:16927286",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5108615756034851,
+      0.20759347081184387,
+      0.28154486417770386
+    ]
+  },
+  {
+    "id": "354:8774475",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5532691478729248,
+      0.2930229604244232,
+      0.15370789170265198
+    ]
+  },
+  {
+    "id": "362:38587347",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3348642885684967,
+      0.16121990978717804,
+      0.5039157867431641
+    ]
+  },
+  {
+    "id": "380:19005293",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5314909219741821,
+      0.25592121481895447,
+      0.21258795261383057
+    ]
+  },
+  {
+    "id": "384:13770184",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5014537572860718,
+      0.2749441862106323,
+      0.2236020863056183
+    ]
+  },
+  {
+    "id": "385:9767444",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.36814257502555847,
+      0.18666043877601624,
+      0.44519707560539246
+    ]
+  },
+  {
+    "id": "385:9955779",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.498259961605072,
+      0.2240569293498993,
+      0.2776830792427063
+    ]
+  },
+  {
+    "id": "386:16495649",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5143515467643738,
+      0.2717452049255371,
+      0.2139032930135727
+    ]
+  },
+  {
+    "id": "388:1148122",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.16704055666923523,
+      0.10260273516178131,
+      0.7303566932678223
+    ]
+  },
+  {
+    "id": "399:791050",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.48831841349601746,
+      0.3388505280017853,
+      0.17283116281032562
+    ]
+  },
+  {
+    "id": "410:14924526",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5110694169998169,
+      0.345449298620224,
+      0.14348125457763672
+    ]
+  },
+  {
+    "id": "411:14924526",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5105236768722534,
+      0.3456377685070038,
+      0.14383850991725922
+    ]
+  },
+  {
+    "id": "415:6309659",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.49776577949523926,
+      0.27288568019866943,
+      0.22934845089912415
+    ]
+  },
+  {
+    "id": "421:11172205",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.16951827704906464,
+      0.10134497284889221,
+      0.7291367053985596
+    ]
+  },
+  {
+    "id": "431:28937856",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5433051586151123,
+      0.2239067554473877,
+      0.2327880710363388
+    ]
+  },
+  {
+    "id": "436:14637235",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3781990706920624,
+      0.17586612701416016,
+      0.44593486189842224
+    ]
+  },
+  {
+    "id": "437:18399038",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.16131682693958282,
+      0.10966765880584717,
+      0.7290155291557312
+    ]
+  },
+  {
+    "id": "439:4423559",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5406996607780457,
+      0.22585874795913696,
+      0.23344160616397858
+    ]
+  },
+  {
+    "id": "440:4423559",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5096218585968018,
+      0.20504805445671082,
+      0.2853300869464874
+    ]
+  },
+  {
+    "id": "443:10165258",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.579169750213623,
+      0.22710907459259033,
+      0.193721204996109
+    ]
+  },
+  {
+    "id": "452:464511",
+    "gold": "contradicted",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.15654291212558746,
+      0.09412466734647751,
+      0.7493324279785156
+    ]
+  },
+  {
+    "id": "452:12804937",
+    "gold": "contradicted",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.38927775621414185,
+      0.1892324984073639,
+      0.42148980498313904
+    ]
+  },
+  {
+    "id": "475:18678095",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.48983776569366455,
+      0.2317197173833847,
+      0.27844250202178955
+    ]
+  },
+  {
+    "id": "478:14767844",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5418424010276794,
+      0.28193140029907227,
+      0.17622622847557068
+    ]
+  },
+  {
+    "id": "491:56893404",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.508090078830719,
+      0.25629621744155884,
+      0.23561373353004456
+    ]
+  },
+  {
+    "id": "501:17930286",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5085932612419128,
+      0.33588048815727234,
+      0.15552616119384766
+    ]
+  },
+  {
+    "id": "502:13071728",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.18150904774665833,
+      0.14251339435577393,
+      0.6759775280952454
+    ]
+  },
+  {
+    "id": "507:30774694",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.520132303237915,
+      0.2435649335384369,
+      0.23630274832248688
+    ]
+  },
+  {
+    "id": "508:13980338",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.232925683259964,
+      0.11482333391904831,
+      0.6522510051727295
+    ]
+  },
+  {
+    "id": "513:13230773",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5309160351753235,
+      0.3204911947250366,
+      0.1485927700996399
+    ]
+  },
+  {
+    "id": "514:16256507",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5459591746330261,
+      0.3024247884750366,
+      0.15161611139774323
+    ]
+  },
+  {
+    "id": "516:29564505",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5406812429428101,
+      0.2955547571182251,
+      0.16376405954360962
+    ]
+  },
+  {
+    "id": "517:15663829",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5211361646652222,
+      0.32796117663383484,
+      0.15090271830558777
+    ]
+  },
+  {
+    "id": "521:34873974",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.48155006766319275,
+      0.27099862694740295,
+      0.24745123088359833
+    ]
+  },
+  {
+    "id": "525:13639330",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.518919825553894,
+      0.2344823181629181,
+      0.24659787118434906
+    ]
+  },
+  {
+    "id": "527:3863543",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.37589430809020996,
+      0.17037925124168396,
+      0.4537264108657837
+    ]
+  },
+  {
+    "id": "528:5476778",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5643361210823059,
+      0.2401425987482071,
+      0.19552132487297058
+    ]
+  },
+  {
+    "id": "532:12991445",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5576578974723816,
+      0.30106982588768005,
+      0.14127226173877716
+    ]
+  },
+  {
+    "id": "533:12991445",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5569834113121033,
+      0.30312520265579224,
+      0.1398913711309433
+    ]
+  },
+  {
+    "id": "535:39368721",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.4939125180244446,
+      0.3377915322780609,
+      0.16829602420330048
+    ]
+  },
+  {
+    "id": "536:16056514",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5408056974411011,
+      0.23000480234622955,
+      0.22918951511383057
+    ]
+  },
+  {
+    "id": "539:13282296",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4902668595314026,
+      0.3668641448020935,
+      0.14286896586418152
+    ]
+  },
+  {
+    "id": "540:11886686",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5482490658760071,
+      0.3026309311389923,
+      0.1491200029850006
+    ]
+  },
+  {
+    "id": "540:25007443",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3106522560119629,
+      0.1617574393749237,
+      0.527590274810791
+    ]
+  },
+  {
+    "id": "544:24221369",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.18110881745815277,
+      0.09403496980667114,
+      0.7248561382293701
+    ]
+  },
+  {
+    "id": "549:9433958",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4529274106025696,
+      0.2159506231546402,
+      0.3311219811439514
+    ]
+  },
+  {
+    "id": "551:33499189",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1622382551431656,
+      0.09654425084590912,
+      0.7412175536155701
+    ]
+  },
+  {
+    "id": "552:1471041",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.579532265663147,
+      0.2721821963787079,
+      0.14828556776046753
+    ]
+  },
+  {
+    "id": "554:1049501",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.4556986391544342,
+      0.1810387223958969,
+      0.3632625639438629
+    ]
+  },
+  {
+    "id": "560:40096222",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.18672001361846924,
+      0.10927198827266693,
+      0.7040079832077026
+    ]
+  },
+  {
+    "id": "569:23460562",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5285861492156982,
+      0.2773992717266083,
+      0.19401460886001587
+    ]
+  },
+  {
+    "id": "575:10300888",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1768777072429657,
+      0.10789762437343597,
+      0.7152246236801147
+    ]
+  },
+  {
+    "id": "577:5289038",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.40811142325401306,
+      0.21455857157707214,
+      0.37732994556427
+    ]
+  },
+  {
+    "id": "578:8764879",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.45810991525650024,
+      0.20522546768188477,
+      0.33666470646858215
+    ]
+  },
+  {
+    "id": "587:16999023",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1687546670436859,
+      0.09645618498325348,
+      0.7347890734672546
+    ]
+  },
+  {
+    "id": "589:10984005",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5119289755821228,
+      0.3298671841621399,
+      0.1582038700580597
+    ]
+  },
+  {
+    "id": "593:19675911",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.48151102662086487,
+      0.3684326112270355,
+      0.15005628764629364
+    ]
+  },
+  {
+    "id": "597:12779444",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4826337993144989,
+      0.3693830072879791,
+      0.1479831337928772
+    ]
+  },
+  {
+    "id": "597:25742130",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4862242341041565,
+      0.371168851852417,
+      0.14260689914226532
+    ]
+  },
+  {
+    "id": "597:36355784",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5006729364395142,
+      0.35714665055274963,
+      0.1421804428100586
+    ]
+  },
+  {
+    "id": "598:25742130",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.4904179573059082,
+      0.35035833716392517,
+      0.15922367572784424
+    ]
+  },
+  {
+    "id": "613:9638032",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5577314496040344,
+      0.2933793067932129,
+      0.14888927340507507
+    ]
+  },
+  {
+    "id": "619:2565138",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.21075960993766785,
+      0.1130971610546112,
+      0.6761432886123657
+    ]
+  },
+  {
+    "id": "619:20888849",
+    "gold": "contradicted",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3229048550128937,
+      0.16656985878944397,
+      0.5105252861976624
+    ]
+  },
+  {
+    "id": "623:17000834",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5151126980781555,
+      0.2771245539188385,
+      0.20776277780532837
+    ]
+  },
+  {
+    "id": "628:24512064",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5471644401550293,
+      0.23998014628887177,
+      0.21285541355609894
+    ]
+  },
+  {
+    "id": "636:24294572",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5632904171943665,
+      0.2605160176753998,
+      0.17619358003139496
+    ]
+  },
+  {
+    "id": "637:25649714",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.46308282017707825,
+      0.3305715322494507,
+      0.20634566247463226
+    ]
+  },
+  {
+    "id": "641:5912283",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4979721009731293,
+      0.34723469614982605,
+      0.15479318797588348
+    ]
+  },
+  {
+    "id": "641:31554917",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.516817033290863,
+      0.2625836730003357,
+      0.22059929370880127
+    ]
+  },
+  {
+    "id": "644:13619127",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5131073594093323,
+      0.33376553654670715,
+      0.15312710404396057
+    ]
+  },
+  {
+    "id": "649:12789595",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.33473503589630127,
+      0.1973244547843933,
+      0.46794047951698303
+    ]
+  },
+  {
+    "id": "659:1215116",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.19705082476139069,
+      0.11720925569534302,
+      0.6857398748397827
+    ]
+  },
+  {
+    "id": "660:1215116",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.17430689930915833,
+      0.13079623878002167,
+      0.694896936416626
+    ]
+  },
+  {
+    "id": "674:2095573",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5502839684486389,
+      0.2975274920463562,
+      0.15218856930732727
+    ]
+  },
+  {
+    "id": "684:4942718",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.36716699600219727,
+      0.17850233614444733,
+      0.454330712556839
+    ]
+  },
+  {
+    "id": "690:18750453",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1883833110332489,
+      0.12320826202630997,
+      0.6884084343910217
+    ]
+  },
+  {
+    "id": "691:10991183",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.25950711965560913,
+      0.12900897860527039,
+      0.6114838123321533
+    ]
+  },
+  {
+    "id": "692:24088502",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5174572467803955,
+      0.2853846251964569,
+      0.19715812802314758
+    ]
+  },
+  {
+    "id": "693:24088502",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5173351168632507,
+      0.2841663360595703,
+      0.1984984427690506
+    ]
+  },
+  {
+    "id": "700:4350400",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.48262715339660645,
+      0.19903704524040222,
+      0.31833580136299133
+    ]
+  },
+  {
+    "id": "702:4350400",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.31143027544021606,
+      0.14391961693763733,
+      0.544650137424469
+    ]
+  },
+  {
+    "id": "715:18421962",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.4683827757835388,
+      0.18646776676177979,
+      0.3451494574546814
+    ]
+  },
+  {
+    "id": "716:18421962",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.46773043274879456,
+      0.18262320756912231,
+      0.34964630007743835
+    ]
+  },
+  {
+    "id": "718:17587795",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5312510132789612,
+      0.2380240112543106,
+      0.23072491586208344
+    ]
+  },
+  {
+    "id": "721:1834762",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5590949654579163,
+      0.2670917809009552,
+      0.17381331324577332
+    ]
+  },
+  {
+    "id": "723:5531479",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5699508786201477,
+      0.2834167778491974,
+      0.1466323584318161
+    ]
+  },
+  {
+    "id": "727:7521113",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3777572214603424,
+      0.18217980861663818,
+      0.4400629699230194
+    ]
+  },
+  {
+    "id": "728:7521113",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.34385713934898376,
+      0.16653621196746826,
+      0.489606648683548
+    ]
+  },
+  {
+    "id": "728:36444198",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.48358455300331116,
+      0.2054150402545929,
+      0.31100037693977356
+    ]
+  },
+  {
+    "id": "729:26851674",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.582700252532959,
+      0.259660542011261,
+      0.15763920545578003
+    ]
+  },
+  {
+    "id": "742:32159283",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5145841836929321,
+      0.32239705324172974,
+      0.16301879286766052
+    ]
+  },
+  {
+    "id": "743:32159283",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5234608054161072,
+      0.3212376534938812,
+      0.1553015559911728
+    ]
+  },
+  {
+    "id": "744:8460275",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5411857962608337,
+      0.3021414875984192,
+      0.15667268633842468
+    ]
+  },
+  {
+    "id": "756:2831620",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3214324712753296,
+      0.15621186792850494,
+      0.5223556160926819
+    ]
+  },
+  {
+    "id": "759:1805641",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5211161375045776,
+      0.32129618525505066,
+      0.15758761763572693
+    ]
+  },
+  {
+    "id": "768:6421792",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.2219127118587494,
+      0.11698245257139206,
+      0.6611048579216003
+    ]
+  },
+  {
+    "id": "770:15476777",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.526698112487793,
+      0.32129982113838196,
+      0.15200206637382507
+    ]
+  },
+  {
+    "id": "775:32275758",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.16252699494361877,
+      0.09360430389642715,
+      0.7438687682151794
+    ]
+  },
+  {
+    "id": "781:24338780",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5522897243499756,
+      0.29749324917793274,
+      0.15021705627441406
+    ]
+  },
+  {
+    "id": "783:40632104",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.18674756586551666,
+      0.09630249440670013,
+      0.7169499397277832
+    ]
+  },
+  {
+    "id": "784:2356950",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5110094547271729,
+      0.19898337125778198,
+      0.2900071442127228
+    ]
+  },
+  {
+    "id": "785:12471115",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.28531575202941895,
+      0.16447733342647552,
+      0.5502068996429443
+    ]
+  },
+  {
+    "id": "793:8551160",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5522641539573669,
+      0.30310285091400146,
+      0.1446329951286316
+    ]
+  },
+  {
+    "id": "800:22543403",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5357087254524231,
+      0.29070234298706055,
+      0.17358894646167755
+    ]
+  },
+  {
+    "id": "805:22180793",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5409103631973267,
+      0.32286447286605835,
+      0.13622510433197021
+    ]
+  },
+  {
+    "id": "808:36606083",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5594187378883362,
+      0.2764260172843933,
+      0.16415515542030334
+    ]
+  },
+  {
+    "id": "811:19799455",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5706234574317932,
+      0.2715180218219757,
+      0.15785852074623108
+    ]
+  },
+  {
+    "id": "814:33387953",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.2249707728624344,
+      0.10947876423597336,
+      0.6655505299568176
+    ]
+  },
+  {
+    "id": "820:8646760",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.36741259694099426,
+      0.1656082570552826,
+      0.46697914600372314
+    ]
+  },
+  {
+    "id": "821:8646760",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.37140172719955444,
+      0.16663947701454163,
+      0.46195879578590393
+    ]
+  },
+  {
+    "id": "823:15319019",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.49656379222869873,
+      0.23720459640026093,
+      0.26623162627220154
+    ]
+  },
+  {
+    "id": "830:1897324",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.179001584649086,
+      0.09666933119297028,
+      0.7243291139602661
+    ]
+  },
+  {
+    "id": "831:1897324",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.18117459118366241,
+      0.0988389253616333,
+      0.7199864387512207
+    ]
+  },
+  {
+    "id": "832:30303335",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.46007755398750305,
+      0.1875850409269333,
+      0.3523373603820801
+    ]
+  },
+  {
+    "id": "834:5483793",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.17133252322673798,
+      0.09233748912811279,
+      0.7363300323486328
+    ]
+  },
+  {
+    "id": "837:15928989",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5302642583847046,
+      0.32369571924209595,
+      0.14604006707668304
+    ]
+  },
+  {
+    "id": "839:1469751",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3548066318035126,
+      0.162209153175354,
+      0.4829842150211334
+    ]
+  },
+  {
+    "id": "845:17741440",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5520053505897522,
+      0.23771710693836212,
+      0.21027760207653046
+    ]
+  },
+  {
+    "id": "847:16787954",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5251290798187256,
+      0.2777899205684662,
+      0.197081059217453
+    ]
+  },
+  {
+    "id": "852:13843341",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5043141841888428,
+      0.30744078755378723,
+      0.1882449835538864
+    ]
+  },
+  {
+    "id": "859:1982286",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5564486384391785,
+      0.2718253433704376,
+      0.17172600328922272
+    ]
+  },
+  {
+    "id": "873:1180972",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.4790876805782318,
+      0.2786156237125397,
+      0.24229668080806732
+    ]
+  },
+  {
+    "id": "873:3315558",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.49490851163864136,
+      0.29444459080696106,
+      0.210646852850914
+    ]
+  },
+  {
+    "id": "873:19307912",
+    "gold": "contradicted",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3675290644168854,
+      0.23148974776268005,
+      0.40098118782043457
+    ]
+  },
+  {
+    "id": "873:27393799",
+    "gold": "contradicted",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.17104773223400116,
+      0.10983627289533615,
+      0.7191159725189209
+    ]
+  },
+  {
+    "id": "873:29025270",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.39523065090179443,
+      0.22510363161563873,
+      0.379665732383728
+    ]
+  },
+  {
+    "id": "879:8426046",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5711445808410645,
+      0.25986814498901367,
+      0.16898725926876068
+    ]
+  },
+  {
+    "id": "880:8426046",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5760600566864014,
+      0.27471524477005005,
+      0.149224653840065
+    ]
+  },
+  {
+    "id": "882:14803797",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5658847689628601,
+      0.28567278385162354,
+      0.14844247698783875
+    ]
+  },
+  {
+    "id": "887:18855191",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.18460509181022644,
+      0.11103053390979767,
+      0.7043644189834595
+    ]
+  },
+  {
+    "id": "903:10648422",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.557107150554657,
+      0.25370028614997864,
+      0.18919256329536438
+    ]
+  },
+  {
+    "id": "904:7370282",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5817795395851135,
+      0.26735225319862366,
+      0.15086817741394043
+    ]
+  },
+  {
+    "id": "907:6923961",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5397267937660217,
+      0.2666707932949066,
+      0.19360233843326569
+    ]
+  },
+  {
+    "id": "911:11254556",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5483285188674927,
+      0.2960393726825714,
+      0.1556321382522583
+    ]
+  },
+  {
+    "id": "913:3203590",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.2108737826347351,
+      0.10448717325925827,
+      0.6846390962600708
+    ]
+  },
+  {
+    "id": "914:3203590",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.19724655151367188,
+      0.0974414199590683,
+      0.7053120732307434
+    ]
+  },
+  {
+    "id": "921:1642727",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4939751625061035,
+      0.32118353247642517,
+      0.1848413497209549
+    ]
+  },
+  {
+    "id": "922:17077004",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5159127712249756,
+      0.3327782452106476,
+      0.15130901336669922
+    ]
+  },
+  {
+    "id": "936:5483793",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5759352445602417,
+      0.2676256000995636,
+      0.1564391702413559
+    ]
+  },
+  {
+    "id": "956:12956194",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.16088031232357025,
+      0.1029289960861206,
+      0.736190676689148
+    ]
+  },
+  {
+    "id": "957:123859",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5365511178970337,
+      0.23420701920986176,
+      0.22924187779426575
+    ]
+  },
+  {
+    "id": "960:8780599",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5323073863983154,
+      0.3281548321247101,
+      0.13953779637813568
+    ]
+  },
+  {
+    "id": "967:2119889",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.33763498067855835,
+      0.16058042645454407,
+      0.5017845630645752
+    ]
+  },
+  {
+    "id": "967:8997410",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.52115398645401,
+      0.20945419371128082,
+      0.26939183473587036
+    ]
+  },
+  {
+    "id": "971:9764256",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5006856322288513,
+      0.35718321800231934,
+      0.14213117957115173
+    ]
+  },
+  {
+    "id": "971:27873158",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.513217568397522,
+      0.3403531014919281,
+      0.14642934501171112
+    ]
+  },
+  {
+    "id": "971:28617573",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.49948298931121826,
+      0.36175280809402466,
+      0.13876426219940186
+    ]
+  },
+  {
+    "id": "971:46695481",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.49973204731941223,
+      0.3595130145549774,
+      0.14075493812561035
+    ]
+  },
+  {
+    "id": "975:5304891",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1811116486787796,
+      0.11182505637407303,
+      0.7070631980895996
+    ]
+  },
+  {
+    "id": "982:2988714",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5283779501914978,
+      0.2524823546409607,
+      0.21913960576057434
+    ]
+  },
+  {
+    "id": "985:6828370",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5641523599624634,
+      0.2554183304309845,
+      0.18042929470539093
+    ]
+  },
+  {
+    "id": "993:16472469",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5594779849052429,
+      0.2996683120727539,
+      0.14085370302200317
+    ]
+  },
+  {
+    "id": "1012:9745001",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5348635911941528,
+      0.30189549922943115,
+      0.1632409244775772
+    ]
+  },
+  {
+    "id": "1014:6277638",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5347697138786316,
+      0.26409175992012024,
+      0.20113852620124817
+    ]
+  },
+  {
+    "id": "1019:11603066",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5753934383392334,
+      0.2472306340932846,
+      0.1773758977651596
+    ]
+  },
+  {
+    "id": "1020:9433958",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5237979292869568,
+      0.2342483252286911,
+      0.24195367097854614
+    ]
+  },
+  {
+    "id": "1021:9433958",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5227919816970825,
+      0.23388272523880005,
+      0.243325337767601
+    ]
+  },
+  {
+    "id": "1024:5373138",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4030758738517761,
+      0.1968950778245926,
+      0.4000290334224701
+    ]
+  },
+  {
+    "id": "1029:11899391",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.569808840751648,
+      0.24613618850708008,
+      0.18405501544475555
+    ]
+  },
+  {
+    "id": "1029:13923140",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.571541965007782,
+      0.2360581010580063,
+      0.1923999935388565
+    ]
+  },
+  {
+    "id": "1029:13940200",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.4513908624649048,
+      0.20081663131713867,
+      0.34779247641563416
+    ]
+  },
+  {
+    "id": "1041:16626264",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.20614533126354218,
+      0.10484727472066879,
+      0.6890073418617249
+    ]
+  },
+  {
+    "id": "1041:25254425",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5636551380157471,
+      0.2174040973186493,
+      0.2189408391714096
+    ]
+  },
+  {
+    "id": "1049:12486491",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5483788847923279,
+      0.2874103784561157,
+      0.164210706949234
+    ]
+  },
+  {
+    "id": "1062:20381484",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5626538395881653,
+      0.2762591540813446,
+      0.1610870510339737
+    ]
+  },
+  {
+    "id": "1086:39281140",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5064581036567688,
+      0.3532000184059143,
+      0.1403418630361557
+    ]
+  },
+  {
+    "id": "1088:37549932",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5030166506767273,
+      0.22629079222679138,
+      0.2706926465034485
+    ]
+  },
+  {
+    "id": "1089:17628888",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4944292902946472,
+      0.23260356485843658,
+      0.272967129945755
+    ]
+  },
+  {
+    "id": "1099:7662206",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3442925810813904,
+      0.17097842693328857,
+      0.4847289025783539
+    ]
+  },
+  {
+    "id": "1100:7662206",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3631110191345215,
+      0.18278755247592926,
+      0.45410141348838806
+    ]
+  },
+  {
+    "id": "1104:3898784",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5055913329124451,
+      0.3557979166507721,
+      0.13861069083213806
+    ]
+  },
+  {
+    "id": "1107:20532591",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5656676292419434,
+      0.2723919153213501,
+      0.16194050014019012
+    ]
+  },
+  {
+    "id": "1110:13770184",
+    "gold": "contradicted",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3236319422721863,
+      0.18648910522460938,
+      0.48987889289855957
+    ]
+  },
+  {
+    "id": "1121:4456756",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5591954588890076,
+      0.2678288519382477,
+      0.17297571897506714
+    ]
+  },
+  {
+    "id": "1130:17997584",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.4450485408306122,
+      0.19694504141807556,
+      0.35800641775131226
+    ]
+  },
+  {
+    "id": "1132:9283422",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5127425193786621,
+      0.1961383819580078,
+      0.2911190688610077
+    ]
+  },
+  {
+    "id": "1132:33499189",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3556429147720337,
+      0.15792879462242126,
+      0.48642832040786743
+    ]
+  },
+  {
+    "id": "1137:33370",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5228328704833984,
+      0.34143298864364624,
+      0.13573406636714935
+    ]
+  },
+  {
+    "id": "1140:12009265",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.48091885447502136,
+      0.2962636649608612,
+      0.22281749546527863
+    ]
+  },
+  {
+    "id": "1144:10071552",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5078772306442261,
+      0.32697585225105286,
+      0.16514696180820465
+    ]
+  },
+  {
+    "id": "1146:13906581",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4745121896266937,
+      0.34828197956085205,
+      0.17720580101013184
+    ]
+  },
+  {
+    "id": "1150:11369420",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.495268315076828,
+      0.21510276198387146,
+      0.28962886333465576
+    ]
+  },
+  {
+    "id": "1163:15305881",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5714072585105896,
+      0.26652753353118896,
+      0.16206516325473785
+    ]
+  },
+  {
+    "id": "1175:31272411",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1674260050058365,
+      0.10773640871047974,
+      0.724837601184845
+    ]
+  },
+  {
+    "id": "1179:31272411",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1652405858039856,
+      0.11124224215745926,
+      0.7235171794891357
+    ]
+  },
+  {
+    "id": "1180:31272411",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.22836486995220184,
+      0.11526206135749817,
+      0.6563730835914612
+    ]
+  },
+  {
+    "id": "1185:16737210",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5007805228233337,
+      0.2920018136501312,
+      0.20721766352653503
+    ]
+  },
+  {
+    "id": "1187:52873726",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5506716370582581,
+      0.21884705126285553,
+      0.2304813116788864
+    ]
+  },
+  {
+    "id": "1191:30655442",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.20289291441440582,
+      0.1190037727355957,
+      0.6781033277511597
+    ]
+  },
+  {
+    "id": "1194:11419230",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.17376554012298584,
+      0.10064633935689926,
+      0.7255880832672119
+    ]
+  },
+  {
+    "id": "1196:25649714",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.29355353116989136,
+      0.20208361744880676,
+      0.5043628811836243
+    ]
+  },
+  {
+    "id": "1197:25649714",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3481893539428711,
+      0.22808034718036652,
+      0.42373034358024597
+    ]
+  },
+  {
+    "id": "1199:16760369",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.22047990560531616,
+      0.13844600319862366,
+      0.6410740613937378
+    ]
+  },
+  {
+    "id": "1200:3441524",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1759897917509079,
+      0.09777117520570755,
+      0.7262390851974487
+    ]
+  },
+  {
+    "id": "1202:3475317",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5533374547958374,
+      0.28407081961631775,
+      0.16259168088436127
+    ]
+  },
+  {
+    "id": "1204:31141365",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.46465396881103516,
+      0.17982332408428192,
+      0.3555227220058441
+    ]
+  },
+  {
+    "id": "1207:18909530",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.43157950043678284,
+      0.20351195335388184,
+      0.3649085760116577
+    ]
+  },
+  {
+    "id": "1213:14407673",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1735299676656723,
+      0.10610109567642212,
+      0.7203689217567444
+    ]
+  },
+  {
+    "id": "1216:24142891",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.43381088972091675,
+      0.1709509640932083,
+      0.39523813128471375
+    ]
+  },
+  {
+    "id": "1221:19736671",
+    "gold": "contradicted",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1780417412519455,
+      0.12163019180297852,
+      0.7003280520439148
+    ]
+  },
+  {
+    "id": "1225:9650982",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.21602942049503326,
+      0.10953810811042786,
+      0.6744324564933777
+    ]
+  },
+  {
+    "id": "1226:13777138",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.4405440092086792,
+      0.1892625242471695,
+      0.3701935410499573
+    ]
+  },
+  {
+    "id": "1232:13905670",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5542052984237671,
+      0.28253284096717834,
+      0.16326186060905457
+    ]
+  },
+  {
+    "id": "1241:4427392",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5540165901184082,
+      0.2857413589954376,
+      0.16024208068847656
+    ]
+  },
+  {
+    "id": "1245:7662395",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5091902613639832,
+      0.29530203342437744,
+      0.1955076903104782
+    ]
+  },
+  {
+    "id": "1259:24341590",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5443357825279236,
+      0.309528648853302,
+      0.14613556861877441
+    ]
+  },
+  {
+    "id": "1262:44172171",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5493493676185608,
+      0.2284572273492813,
+      0.2221933901309967
+    ]
+  },
+  {
+    "id": "1266:37480103",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5069047212600708,
+      0.33570384979248047,
+      0.15739142894744873
+    ]
+  },
+  {
+    "id": "1270:13900610",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.48740530014038086,
+      0.3142361044883728,
+      0.19835855066776276
+    ]
+  },
+  {
+    "id": "1271:13768432",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5265061259269714,
+      0.32160529494285583,
+      0.15188857913017273
+    ]
+  },
+  {
+    "id": "1272:17081238",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.15862151980400085,
+      0.09910500049591064,
+      0.7422735095024109
+    ]
+  },
+  {
+    "id": "1273:11041152",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5735772252082825,
+      0.24504131078720093,
+      0.1813814342021942
+    ]
+  },
+  {
+    "id": "1274:4406819",
+    "gold": "supported",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3209493160247803,
+      0.1574445217847824,
+      0.5216061472892761
+    ]
+  },
+  {
+    "id": "1274:12428814",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1658181995153427,
+      0.09829571098089218,
+      0.7358860373497009
+    ]
+  },
+  {
+    "id": "1274:27731651",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.18522608280181885,
+      0.10390150547027588,
+      0.7108724117279053
+    ]
+  },
+  {
+    "id": "1278:11335781",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.522674024105072,
+      0.2914547622203827,
+      0.1858711689710617
+    ]
+  },
+  {
+    "id": "1279:11335781",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5237588286399841,
+      0.28966718912124634,
+      0.18657399713993073
+    ]
+  },
+  {
+    "id": "1280:4387784",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.3477015197277069,
+      0.15843555331230164,
+      0.49386295676231384
+    ]
+  },
+  {
+    "id": "1281:4387784",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.24647681415081024,
+      0.11514546722173691,
+      0.6383777260780334
+    ]
+  },
+  {
+    "id": "1282:23649163",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5542758703231812,
+      0.27986082434654236,
+      0.1658632904291153
+    ]
+  },
+  {
+    "id": "1290:4687948",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5427823066711426,
+      0.3077840209007263,
+      0.14943359792232513
+    ]
+  },
+  {
+    "id": "1298:11718220",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5257534384727478,
+      0.3093244731426239,
+      0.16492213308811188
+    ]
+  },
+  {
+    "id": "1303:12631697",
+    "gold": "contradicted",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.19489404559135437,
+      0.10664372891187668,
+      0.698462188243866
+    ]
+  },
+  {
+    "id": "1316:27910499",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.22339586913585663,
+      0.11585748195648193,
+      0.6607466340065002
+    ]
+  },
+  {
+    "id": "1319:16284655",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.44477590918540955,
+      0.19419318437576294,
+      0.3610309064388275
+    ]
+  },
+  {
+    "id": "1320:16284655",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.4845724403858185,
+      0.21357202529907227,
+      0.30185556411743164
+    ]
+  },
+  {
+    "id": "1332:5304891",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1984596848487854,
+      0.10583376884460449,
+      0.6957065463066101
+    ]
+  },
+  {
+    "id": "1335:27910499",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.559074878692627,
+      0.25874531269073486,
+      0.18217971920967102
+    ]
+  },
+  {
+    "id": "1336:27910499",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5580195784568787,
+      0.2527942657470703,
+      0.18918612599372864
+    ]
+  },
+  {
+    "id": "1337:20231138",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.48102906346321106,
+      0.2151089459657669,
+      0.30386194586753845
+    ]
+  },
+  {
+    "id": "1339:15482274",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5125667452812195,
+      0.3392735719680786,
+      0.1481596678495407
+    ]
+  },
+  {
+    "id": "1344:9559146",
+    "gold": "insufficient_evidence",
+    "label": "supported",
+    "probabilities": [
+      0.5129901170730591,
+      0.24791990220546722,
+      0.2390899360179901
+    ]
+  },
+  {
+    "id": "1352:12885341",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5460123419761658,
+      0.23111984133720398,
+      0.22286777198314667
+    ]
+  },
+  {
+    "id": "1359:11614737",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5377969145774841,
+      0.30897244811058044,
+      0.15323065221309662
+    ]
+  },
+  {
+    "id": "1362:8290953",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.20403210818767548,
+      0.13128067553043365,
+      0.6646872162818909
+    ]
+  },
+  {
+    "id": "1363:8290953",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.23723018169403076,
+      0.14198920130729675,
+      0.6207805871963501
+    ]
+  },
+  {
+    "id": "1368:2425364",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.49885234236717224,
+      0.26448214054107666,
+      0.23666556179523468
+    ]
+  },
+  {
+    "id": "1370:2425364",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5235550403594971,
+      0.2792552411556244,
+      0.19718974828720093
+    ]
+  },
+  {
+    "id": "1379:16322674",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.49016326665878296,
+      0.32871901988983154,
+      0.18111774325370789
+    ]
+  },
+  {
+    "id": "1379:17450673",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.49456867575645447,
+      0.32576417922973633,
+      0.17966708540916443
+    ]
+  },
+  {
+    "id": "1379:23557241",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.4990151822566986,
+      0.3205433785915375,
+      0.18044136464595795
+    ]
+  },
+  {
+    "id": "1379:27123743",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.49660465121269226,
+      0.2813713550567627,
+      0.22202394902706146
+    ]
+  },
+  {
+    "id": "1382:17755060",
+    "gold": "contradicted",
+    "label": "supported",
+    "probabilities": [
+      0.5669369697570801,
+      0.2347770482301712,
+      0.19828595221042633
+    ]
+  },
+  {
+    "id": "1385:306006",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5525459051132202,
+      0.2658432126045227,
+      0.18161091208457947
+    ]
+  },
+  {
+    "id": "1389:23895668",
+    "gold": "supported",
+    "label": "supported",
+    "probabilities": [
+      0.5590208172798157,
+      0.256733238697052,
+      0.18424594402313232
+    ]
+  },
+  {
+    "id": "1395:17717391",
+    "gold": "insufficient_evidence",
+    "label": "insufficient_evidence",
+    "probabilities": [
+      0.1632896214723587,
+      0.09966397285461426,
+      0.7370464205741882
+    ]
+  }
+]

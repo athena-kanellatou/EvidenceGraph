@@ -1,0 +1,511 @@
+{
+  "status": "measured",
+  "config": {
+    "data": "data/processed/test.jsonl",
+    "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "per_class": 10,
+    "seed": 42,
+    "threads": 4,
+    "out": "evaluation/results/zero_shot.json"
+  },
+  "n": 30,
+  "data_sha256": "db55b22d36e01951c5cf93d97141582d1ce5c2a0e8103cf466dbcef4da1ef2ac",
+  "model_commit": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "zero_shot_llm": {
+    "n": 30,
+    "label_order": [
+      "supported",
+      "contradicted",
+      "insufficient_evidence"
+    ],
+    "accuracy": 0.26666666666666666,
+    "macro_f1": 0.14414414414414414,
+    "per_class": {
+      "supported": {
+        "precision": 0.2962962962962963,
+        "recall": 0.8,
+        "f1-score": 0.43243243243243246,
+        "support": 10.0
+      },
+      "contradicted": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 10.0
+      },
+      "insufficient_evidence": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 10.0
+      },
+      "accuracy": 0.26666666666666666,
+      "macro avg": {
+        "precision": 0.09876543209876543,
+        "recall": 0.26666666666666666,
+        "f1-score": 0.14414414414414414,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.09876543209876543,
+        "recall": 0.26666666666666666,
+        "f1-score": 0.14414414414414414,
+        "support": 30.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        8,
+        0,
+        2
+      ],
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        10,
+        0,
+        0
+      ]
+    ],
+    "ece_10_bins": 0.369522042075793,
+    "brier_multiclass": 0.8525722144691462,
+    "calibration_note": "Raw model probabilities; ECE is descriptive, not calibrated certainty."
+  },
+  "fine_tuned_encoder_same_subset": {
+    "n": 30,
+    "label_order": [
+      "supported",
+      "contradicted",
+      "insufficient_evidence"
+    ],
+    "accuracy": 0.5,
+    "macro_f1": 0.40972222222222215,
+    "per_class": {
+      "supported": {
+        "precision": 0.4090909090909091,
+        "recall": 0.9,
+        "f1-score": 0.5625,
+        "support": 10.0
+      },
+      "contradicted": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 10.0
+      },
+      "insufficient_evidence": {
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1-score": 0.6666666666666666,
+        "support": 10.0
+      },
+      "accuracy": 0.5,
+      "macro avg": {
+        "precision": 0.3863636363636364,
+        "recall": 0.5,
+        "f1-score": 0.40972222222222215,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.38636363636363635,
+        "recall": 0.5,
+        "f1-score": 0.4097222222222222,
+        "support": 30.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        4,
+        0,
+        6
+      ]
+    ],
+    "ece_10_bins": 0.17574876646200818,
+    "brier_multiclass": 0.5697799932557196,
+    "calibration_note": "Raw model probabilities; ECE is descriptive, not calibrated certainty."
+  },
+  "tfidf_same_subset": {
+    "n": 30,
+    "label_order": [
+      "supported",
+      "contradicted",
+      "insufficient_evidence"
+    ],
+    "accuracy": 0.3333333333333333,
+    "macro_f1": 0.3403678277820154,
+    "per_class": {
+      "supported": {
+        "precision": 0.23076923076923078,
+        "recall": 0.3,
+        "f1-score": 0.2608695652173913,
+        "support": 10.0
+      },
+      "contradicted": {
+        "precision": 0.3333333333333333,
+        "recall": 0.3,
+        "f1-score": 0.3157894736842105,
+        "support": 10.0
+      },
+      "insufficient_evidence": {
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1-score": 0.4444444444444444,
+        "support": 10.0
+      },
+      "accuracy": 0.3333333333333333,
+      "macro avg": {
+        "precision": 0.3547008547008547,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3403678277820154,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.35470085470085466,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3403678277820154,
+        "support": 30.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        3,
+        5,
+        2
+      ],
+      [
+        5,
+        3,
+        2
+      ],
+      [
+        5,
+        1,
+        4
+      ]
+    ],
+    "ece_10_bins": 0.13579987324849346,
+    "brier_multiclass": 0.698625775253449,
+    "calibration_note": "Raw model probabilities; ECE is descriptive, not calibrated certainty."
+  },
+  "records": [
+    {
+      "id": "236:4388470",
+      "gold": "supported",
+      "label": "supported",
+      "probabilities": [
+        0.5723444223403931,
+        0.17078112065792084,
+        0.25687453150749207
+      ]
+    },
+    {
+      "id": "70:4414547",
+      "gold": "supported",
+      "label": "supported",
+      "probabilities": [
+        0.8259062170982361,
+        0.0768740102648735,
+        0.09721975773572922
+      ]
+    },
+    {
+      "id": "723:5531479",
+      "gold": "supported",
+      "label": "supported",
+      "probabilities": [
+        0.5824369192123413,
+        0.1802956908941269,
+        0.237267404794693
+      ]
+    },
+    {
+      "id": "597:12779444",
+      "gold": "supported",
+      "label": "insufficient_evidence",
+      "probabilities": [
+        0.39432525634765625,
+        0.19085387885570526,
+        0.4148208200931549
+      ]
+    },
+    {
+      "id": "540:11886686",
+      "gold": "supported",
+      "label": "supported",
+      "probabilities": [
+        0.6006636619567871,
+        0.1983114778995514,
+        0.20102490484714508
+      ]
+    },
+    {
+      "id": "279:14376683",
+      "gold": "supported",
+      "label": "supported",
+      "probabilities": [
+        0.7331094145774841,
+        0.11461888253688812,
+        0.15227170288562775
+      ]
+    },
+    {
+      "id": "218:21366394",
+      "gold": "supported",
+      "label": "insufficient_evidence",
+      "probabilities": [
+        0.2574370801448822,
+        0.0861641988158226,
+        0.6563987731933594
+      ]
+    },
+    {
+      "id": "179:23557241",
+      "gold": "supported",
+      "label": "supported",
+      "probabilities": [
+        0.8236988186836243,
+        0.09240023046731949,
+        0.08390092849731445
+      ]
+    },
+    {
+      "id": "1132:33499189",
+      "gold": "supported",
+      "label": "supported",
+      "probabilities": [
+        0.5336012840270996,
+        0.19706322252750397,
+        0.2693355083465576
+      ]
+    },
+    {
+      "id": "100:4381486",
+      "gold": "supported",
+      "label": "supported",
+      "probabilities": [
+        0.6564764380455017,
+        0.17004747688770294,
+        0.17347612977027893
+      ]
+    },
+    {
+      "id": "54:49556906",
+      "gold": "contradicted",
+      "label": "supported",
+      "probabilities": [
+        0.6972895264625549,
+        0.13944725692272186,
+        0.16326312720775604
+      ]
+    },
+    {
+      "id": "185:18340282",
+      "gold": "contradicted",
+      "label": "supported",
+      "probabilities": [
+        0.7720553874969482,
+        0.13279570639133453,
+        0.0951489582657814
+      ]
+    },
+    {
+      "id": "674:2095573",
+      "gold": "contradicted",
+      "label": "supported",
+      "probabilities": [
+        0.8148686289787292,
+        0.0896722748875618,
+        0.09545909613370895
+      ]
+    },
+    {
+      "id": "718:17587795",
+      "gold": "contradicted",
+      "label": "supported",
+      "probabilities": [
+        0.5768120884895325,
+        0.200772225856781,
+        0.22241567075252533
+      ]
+    },
+    {
+      "id": "1303:12631697",
+      "gold": "contradicted",
+      "label": "supported",
+      "probabilities": [
+        0.4363052546977997,
+        0.35181766748428345,
+        0.21187707781791687
+      ]
+    },
+    {
+      "id": "1382:17755060",
+      "gold": "contradicted",
+      "label": "supported",
+      "probabilities": [
+        0.6960798501968384,
+        0.14730018377304077,
+        0.15661998093128204
+      ]
+    },
+    {
+      "id": "598:25742130",
+      "gold": "contradicted",
+      "label": "supported",
+      "probabilities": [
+        0.4538740813732147,
+        0.16237331926822662,
+        0.3837525248527527
+      ]
+    },
+    {
+      "id": "1041:25254425",
+      "gold": "contradicted",
+      "label": "supported",
+      "probabilities": [
+        0.5932108759880066,
+        0.1561519056558609,
+        0.25063714385032654
+      ]
+    },
+    {
+      "id": "219:21366394",
+      "gold": "contradicted",
+      "label": "insufficient_evidence",
+      "probabilities": [
+        0.25704070925712585,
+        0.08664792031049728,
+        0.6563113331794739
+      ]
+    },
+    {
+      "id": "692:24088502",
+      "gold": "contradicted",
+      "label": "supported",
+      "probabilities": [
+        0.7764073014259338,
+        0.09851575642824173,
+        0.12507690489292145
+      ]
+    },
+    {
+      "id": "691:10991183",
+      "gold": "insufficient_evidence",
+      "label": "supported",
+      "probabilities": [
+        0.5125241279602051,
+        0.20380036532878876,
+        0.2836756110191345
+      ]
+    },
+    {
+      "id": "13:1606628",
+      "gold": "insufficient_evidence",
+      "label": "supported",
+      "probabilities": [
+        0.891265332698822,
+        0.04201309382915497,
+        0.0667215958237648
+      ]
+    },
+    {
+      "id": "439:4423559",
+      "gold": "insufficient_evidence",
+      "label": "supported",
+      "probabilities": [
+        0.6199477314949036,
+        0.13932783901691437,
+        0.24072451889514923
+      ]
+    },
+    {
+      "id": "1200:3441524",
+      "gold": "insufficient_evidence",
+      "label": "supported",
+      "probabilities": [
+        0.550202488899231,
+        0.2036411464214325,
+        0.24615636467933655
+      ]
+    },
+    {
+      "id": "831:1897324",
+      "gold": "insufficient_evidence",
+      "label": "supported",
+      "probabilities": [
+        0.5588980317115784,
+        0.22155867516994476,
+        0.21954326331615448
+      ]
+    },
+    {
+      "id": "437:18399038",
+      "gold": "insufficient_evidence",
+      "label": "supported",
+      "probabilities": [
+        0.6062184572219849,
+        0.1792439967393875,
+        0.2145375907421112
+      ]
+    },
+    {
+      "id": "554:1049501",
+      "gold": "insufficient_evidence",
+      "label": "supported",
+      "probabilities": [
+        0.575619637966156,
+        0.19983430206775665,
+        0.22454605996608734
+      ]
+    },
+    {
+      "id": "830:1897324",
+      "gold": "insufficient_evidence",
+      "label": "supported",
+      "probabilities": [
+        0.5616613030433655,
+        0.2147628217935562,
+        0.22357584536075592
+      ]
+    },
+    {
+      "id": "303:4388470",
+      "gold": "insufficient_evidence",
+      "label": "supported",
+      "probabilities": [
+        0.5845170617103577,
+        0.16519103944301605,
+        0.25029197335243225
+      ]
+    },
+    {
+      "id": "275:14819804",
+      "gold": "insufficient_evidence",
+      "label": "supported",
+      "probabilities": [
+        0.7521359920501709,
+        0.11191899329423904,
+        0.13594500720500946
+      ]
+    }
+  ],
+  "limitations": [
+    "Small balanced subset; not representative of the full class distribution.",
+    "Zero-shot means no task examples or parameter updates for this baseline.",
+    "Probabilities are normalized over A/B/C next-token logits only.",
+    "One fixed prompt and one small open model; no provider sweep."
+  ]
+}

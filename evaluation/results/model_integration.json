@@ -1,0 +1,45 @@
+{
+  "question": "0-dimensional biomaterials show inductive properties.",
+  "parsed": {
+    "claim": "0-dimensional biomaterials show inductive properties.",
+    "search_query": "0-dimensional biomaterials show inductive properties.",
+    "population": "",
+    "intervention": "",
+    "outcome": "",
+    "source_id": "31715818"
+  },
+  "sources": [
+    {
+      "source_id": "31715818",
+      "title": "New opportunities: the use of nanotechnologies to manipulate and track stem cells.",
+      "url": "https://github.com/allenai/scifact",
+      "text": "Nanotechnologies are emerging platforms that could be useful in measuring, understanding, and manipulating stem cells. Examples include magnetic nanoparticles and quantum dots for stem cell labeling and in vivo tracking; nanoparticles, carbon nanotubes, and polyplexes for the intracellular delivery of genes/oligonucleotides and protein/peptides; and engineered nanometer-scale scaffolds for stem cell differentiation and transplantation. This review examines the use of nanotechnologies for stem cell tracking, differentiation, and transplantation. We further discuss their utility and the potential concerns regarding their cytotoxicity.",
+      "kind": "abstract"
+    }
+  ],
+  "passages": [
+    {
+      "source_id": "31715818",
+      "quote": "Nanotechnologies are emerging platforms that could be useful in measuring, understanding, and manipulating stem cells. Examples include magnetic nanoparticles and quantum dots for stem cell labeling and in vivo tracking; nanoparticles, carbon nanotubes, and polyplexes for the intracellular delivery of genes/oligonucleotides and protein/peptides; and engineered nanometer-scale scaffolds for stem cell differentiation and transplantation. This review examines the use of nanotechnologies for stem cell tracking, differentiation, and transplantation. We further discuss their utility and the potential concerns regarding their cytotoxicity.",
+      "start": 0,
+      "end": 640
+    }
+  ],
+  "predictions": [
+    {
+      "label": "insufficient_evidence",
+      "probabilities": [
+        0.18048863112926483,
+        0.11057842522859573,
+        0.7089329361915588
+      ]
+    }
+  ],
+  "validation_errors": [],
+  "review_reasons": [
+    "experimental classifier requires review",
+    "insufficient evidence",
+    "low confidence"
+  ],
+  "status": "awaiting_review"
+}

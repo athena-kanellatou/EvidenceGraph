@@ -1,0 +1,9 @@
+{
+  "systems": [
+    {"name": "model_a_direct", "backend": "llm", "mode": "direct", "model": "REPLACE_MODEL_A", "base_url_env": "MODEL_A_URL", "api_key_env": "MODEL_A_KEY"},
+    {"name": "model_a_k1", "backend": "llm", "mode": "retrieval", "depth": 1, "model": "REPLACE_MODEL_A", "base_url_env": "MODEL_A_URL", "api_key_env": "MODEL_A_KEY"},
+    {"name": "model_a_k3", "backend": "llm", "mode": "retrieval", "depth": 3, "model": "REPLACE_MODEL_A", "base_url_env": "MODEL_A_URL", "api_key_env": "MODEL_A_KEY"},
+    {"name": "model_b_k3", "backend": "llm", "mode": "retrieval", "depth": 3, "model": "REPLACE_MODEL_B", "base_url_env": "MODEL_B_URL", "api_key_env": "MODEL_B_KEY"}
+  ]
+}
+

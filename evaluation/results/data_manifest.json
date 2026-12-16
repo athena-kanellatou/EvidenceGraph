@@ -1,0 +1,44 @@
+{
+  "dataset": "SciFact",
+  "source": "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz",
+  "archive_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+  "seed": 42,
+  "protocol": "official train split by normalized exact claim; official dev as test",
+  "dropped_dev_pairs_overlapping_train_claims": 2,
+  "limitations": [
+    "Exact-claim disjointness does not rule out paraphrase leakage.",
+    "Documents can overlap across splits; this tests new claims, not new documents.",
+    "NEI denotes unannotated cited documents, not proof of no effect.",
+    "Input is a whole abstract; truncation can lose relevant evidence."
+  ],
+  "splits": {
+    "train": {
+      "rows": 784,
+      "labels": {
+        "insufficient_evidence": 301,
+        "contradicted": 160,
+        "supported": 323
+      },
+      "sha256": "31e8e70d99189151819f65a54fdaab00baae11e7a064e47d00a9cddf1bb8d6dc"
+    },
+    "validation": {
+      "rows": 135,
+      "labels": {
+        "insufficient_evidence": 54,
+        "contradicted": 34,
+        "supported": 47
+      },
+      "sha256": "a3be2f0606a716e44fb58ccadcce0a40dd3badf89fde5fb531aad53a05d28792"
+    },
+    "test": {
+      "rows": 337,
+      "labels": {
+        "insufficient_evidence": 128,
+        "supported": 138,
+        "contradicted": 71
+      },
+      "sha256": "db55b22d36e01951c5cf93d97141582d1ce5c2a0e8103cf466dbcef4da1ef2ac"
+    }
+  },
+  "document_overlap_train_test": 162
+}
