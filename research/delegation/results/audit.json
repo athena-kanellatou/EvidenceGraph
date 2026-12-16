@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "tracks": {
+    "development_natural": {
+      "units": 40,
+      "distinct_cases": 40,
+      "failed_arms": 0
+    },
+    "development_constructed": {
+      "units": 64,
+      "distinct_cases": 64,
+      "failed_arms": 0
+    },
+    "evaluation_natural": {
+      "units": 90,
+      "distinct_cases": 30,
+      "failed_arms": 0
+    },
+    "evaluation_constructed": {
+      "units": 96,
+      "distinct_cases": 96,
+      "failed_arms": 0
+    }
+  },
+  "model_identity": {
+    "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "backend": "local_causal_lm_choice_scoring",
+    "torch": "2.15.0+cpu",
+    "dtype": "torch.bfloat16"
+  },
+  "source_disjoint": true,
+  "payload_gold_leakage_detected": false
+}

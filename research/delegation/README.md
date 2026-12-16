@@ -5,7 +5,8 @@ and whether a monitor benefits from seeing worker findings. This extends Evidenc
 existing schemas, citation checks, SciFact data pipeline and LangGraph orchestration.
 
 Read `PROTOCOL.md` before running inference. `REPORT.md` is generated from saved results after
-evaluation. Human review remains a separate, explicit requirement; blank sheets are not ratings.
+evaluation; `FINDINGS.md` gives a bounded interpretation. Human review remains a separate,
+explicit requirement; blank sheets are not ratings.
 
 ## Install and prepare
 
@@ -62,6 +63,9 @@ python -m study.run --stage evaluation --track constructed --repeats 1 \
 
 Do not overwrite a historical seal. For a new environment or changed protocol, use a named new
 seal with `study.freeze --out PATH` and `study.run --seal PATH`, preserving the original artifacts.
+The recorded local fingerprint binds source-file paths as well as installed versions; moving
+the checkout therefore requires a new named local seal. Saved-result analysis is portable and
+does not require recreating the historical execution path.
 Resume only the same immutable experiment: completed claim/repeat units are skipped, and
 incompatible sidecar metadata is rejected. Evaluation does not allow post-freeze subsetting.
 
@@ -111,3 +115,13 @@ This is a controlled comparison of a small local model on benign evidence workfl
 resource ceiling does not mean equal actual use. Source/span integrity does not prove semantic
 support. Constructed failure detection does not validate natural-error detection. Findings
 transfer to biosecurity research only as methods, not measured biosecurity effectiveness.
+
+Natural monitoring false alarms are defined relative to classification/citation correctness.
+A flag on a correct label may still identify a real workflow problem; completed human workflow
+annotation is needed to decide whether such a block was unnecessary. The natural arm uses
+harness-attached full-abstract citations, so free-form quotation and omission failures are not
+generatively tested there. Also, extra workflow visibility increases prompt length; a future
+length-matched sham-context control would help isolate the value of the information itself.
+
+After evaluation, `python -m research.delegation.analyze_cases` exports deterministic post-hoc
+review candidates. These examples do not establish the prevalence or cause of semantic errors.

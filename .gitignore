@@ -15,4 +15,5 @@ wandb/
 runs/
 data/cache/
 data/study/
+research/delegation/review/*.mapping.json
 .DS_Store

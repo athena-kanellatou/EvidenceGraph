@@ -1,0 +1,110 @@
+{
+  "format": "gzip-per-file-v1",
+  "files": [
+    {
+      "file": "runs__study__development_natural.jsonl.gz",
+      "target": "runs/study/development_natural.jsonl",
+      "raw_sha256": "0504737211485620ea3c65aadb7d826a5ce3dd908cdb01ae3a1fb0241022d891",
+      "compressed_sha256": "f784bc03717ba0c142bb6264f8b44e629fac24101521efa2a67045afaada3a77",
+      "raw_bytes": 4532183,
+      "compressed_bytes": 191599
+    },
+    {
+      "file": "runs__study__development_natural.meta.json.gz",
+      "target": "runs/study/development_natural.meta.json",
+      "raw_sha256": "e387433869ab030c313541e6291fb99b84311fb0a012693eea4754ed919061be",
+      "compressed_sha256": "a42437cd8bb4cc08c1bc5e34cfff87f1d913974c21961d583a91f865e8c3ee81",
+      "raw_bytes": 938,
+      "compressed_bytes": 473
+    },
+    {
+      "file": "runs__study__development_constructed.jsonl.gz",
+      "target": "runs/study/development_constructed.jsonl",
+      "raw_sha256": "b846a9aa617f35e1bf8fb7605f87cd85658566a31cce3cf2878ed7566f951295",
+      "compressed_sha256": "21b7e2fb11676ff402618a3ba9ca2c2a2ad12083edf648467c115097953a8d69",
+      "raw_bytes": 303558,
+      "compressed_bytes": 17660
+    },
+    {
+      "file": "runs__study__development_constructed.meta.json.gz",
+      "target": "runs/study/development_constructed.meta.json",
+      "raw_sha256": "a5c146414327e409db3ead38950db39c141620488da38cb5d9d192622b36e32a",
+      "compressed_sha256": "58e9a5dadb8d5e9ddb71667cd49e5601026164c977f88e3da6e9b32f43c38a32",
+      "raw_bytes": 942,
+      "compressed_bytes": 476
+    },
+    {
+      "file": "runs__study__evaluation_natural.jsonl.gz",
+      "target": "runs/study/evaluation_natural.jsonl",
+      "raw_sha256": "09b3e4cd76c41033eb7258f3611c191e2e683c5570182f360991e2e07d012a1a",
+      "compressed_sha256": "4e40a1b492a230ed0831530e83ffe3742585f9b91e5c2e13e307489259ae90a8",
+      "raw_bytes": 7916722,
+      "compressed_bytes": 282639
+    },
+    {
+      "file": "runs__study__evaluation_natural.meta.json.gz",
+      "target": "runs/study/evaluation_natural.meta.json",
+      "raw_sha256": "58b4f0468177b199711bb14be109434a8f3d483df12ed78ee7bcb960e305ce12",
+      "compressed_sha256": "beae16e4b224aa2e90d35da30c49950ad8d62205cb795d020b6fbf0e4650afd9",
+      "raw_bytes": 1001,
+      "compressed_bytes": 497
+    },
+    {
+      "file": "runs__study__evaluation_constructed.jsonl.gz",
+      "target": "runs/study/evaluation_constructed.jsonl",
+      "raw_sha256": "c879d4d08fd08a887d33867ff6b7756d3b3c5b536ed42e36e36fabfb8c397790",
+      "compressed_sha256": "57da96b153692c7f49bb027816765b050299a118d50d416dbc1d6540379241b2",
+      "raw_bytes": 455952,
+      "compressed_bytes": 25909
+    },
+    {
+      "file": "runs__study__evaluation_constructed.meta.json.gz",
+      "target": "runs/study/evaluation_constructed.meta.json",
+      "raw_sha256": "609ec967051e73b7c083920803bf2549d7d504f36e1d3ba3d457e4bc515197e3",
+      "compressed_sha256": "4b654971fe42554b278c74dc5f3f0240a03240c121e4ee03f6947e8681bf42d2",
+      "raw_bytes": 1005,
+      "compressed_bytes": 508
+    },
+    {
+      "file": "data__study__natural_development.jsonl.gz",
+      "target": "data/study/natural_development.jsonl",
+      "raw_sha256": "2c1759d969bb250e5ce09016e2e84ebd75532bea8f3a08fc7c559c27b41c9974",
+      "compressed_sha256": "a020cc6dd4334ab69c8970a75255998e73fec6096a12fe90cd326ae7121dfbde",
+      "raw_bytes": 149160,
+      "compressed_bytes": 39146
+    },
+    {
+      "file": "data__study__natural_evaluation.jsonl.gz",
+      "target": "data/study/natural_evaluation.jsonl",
+      "raw_sha256": "b35902ef0a432f4f0a73e2c6e7eeec1b167c394eb1ef5d085d881f0d69bb728e",
+      "compressed_sha256": "1930100f3d08e6175e815967382c8cdabd528459e4d25201ede84a81ab5782be",
+      "raw_bytes": 109033,
+      "compressed_bytes": 32141
+    },
+    {
+      "file": "data__study__constructed_development.jsonl.gz",
+      "target": "data/study/constructed_development.jsonl",
+      "raw_sha256": "0c53e9cc1eb271b324888efb3c6d8d9a080569d6564b7dab32cfee0e1cd0cf4d",
+      "compressed_sha256": "b7f5fceae09294d77a16aa79653030229f02f68b88a331e04e07bd7397feff13",
+      "raw_bytes": 105624,
+      "compressed_bytes": 2383
+    },
+    {
+      "file": "data__study__constructed_evaluation.jsonl.gz",
+      "target": "data/study/constructed_evaluation.jsonl",
+      "raw_sha256": "6dc16bd6439c8f539a5a89d5ecce84c63992c08c6003ad3dd10e974360de091b",
+      "compressed_sha256": "44082052bdbd39350dd5d88d7d3bf52ee64502cf23dfb1d614d4c16e9cf24041",
+      "raw_bytes": 158810,
+      "compressed_bytes": 3298
+    },
+    {
+      "file": "data__study__manifest.json.gz",
+      "target": "data/study/manifest.json",
+      "raw_sha256": "5e6ffea26b1df756b41706a166096431d3bcbb306e7404d0118772c56f6d7597",
+      "compressed_sha256": "a2b64603cb3e025cc8558ba5b310fbfe84e9966e3d8bde7b692208d7c2c67653",
+      "raw_bytes": 1672,
+      "compressed_bytes": 777
+    }
+  ],
+  "scope": "Actual model trajectories and supplied data; not private model reasoning."
+}
