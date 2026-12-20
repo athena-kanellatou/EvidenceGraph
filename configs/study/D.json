@@ -1,0 +1,5 @@
+{
+  "system": "D",
+  "role": "team_full_workflow_monitor",
+  "shared_config": "configs/study/experiment.json"
+}

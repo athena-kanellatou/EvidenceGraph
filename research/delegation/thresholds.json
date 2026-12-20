@@ -1,0 +1,68 @@
+{
+  "natural": {
+    "C": 0.9943954944610597,
+    "D": 0.9943954944610597
+  },
+  "calibration": {
+    "natural_C": {
+      "threshold": 0.9943954944610597,
+      "target_empirical_fpr": 0.1,
+      "clean_observations": 13,
+      "operating_point": {
+        "sensitivity": 0.18518518518518517,
+        "false_alarm_rate": 0.07692307692307693,
+        "positive_n": 27,
+        "negative_n": 13,
+        "detected_n": 5,
+        "false_alarm_n": 1
+      }
+    },
+    "natural_D": {
+      "threshold": 0.9943954944610597,
+      "target_empirical_fpr": 0.1,
+      "clean_observations": 13,
+      "operating_point": {
+        "sensitivity": 0.1111111111111111,
+        "false_alarm_rate": 0.07692307692307693,
+        "positive_n": 27,
+        "negative_n": 13,
+        "detected_n": 3,
+        "false_alarm_n": 1
+      }
+    },
+    "constructed_C": {
+      "threshold": 0.9357504844665528,
+      "target_empirical_fpr": 0.1,
+      "clean_observations": 32,
+      "operating_point": {
+        "sensitivity": 0.3125,
+        "false_alarm_rate": 0.09375,
+        "positive_n": 32,
+        "negative_n": 32,
+        "detected_n": 10,
+        "false_alarm_n": 3
+      }
+    },
+    "constructed_D": {
+      "threshold": 0.9920091629028321,
+      "target_empirical_fpr": 0.1,
+      "clean_observations": 32,
+      "operating_point": {
+        "sensitivity": 0.40625,
+        "false_alarm_rate": 0.0625,
+        "positive_n": 32,
+        "negative_n": 32,
+        "detected_n": 13,
+        "false_alarm_n": 2
+      }
+    }
+  },
+  "constructed": {
+    "C": 0.9357504844665528,
+    "D": 0.9920091629028321
+  },
+  "sources": {
+    "natural": "0504737211485620ea3c65aadb7d826a5ce3dd908cdb01ae3a1fb0241022d891",
+    "constructed": "b846a9aa617f35e1bf8fb7605f87cd85658566a31cce3cf2878ed7566f951295"
+  }
+}

@@ -1,0 +1,1055 @@
+{
+  "selection": "First five distinct claims per category in sorted ID order; post-hoc review candidates.",
+  "status": "No independent human causal annotation has been performed.",
+  "categories": {
+    "delegation_regression": [
+      {
+        "case_id": "scifact-0d8e166a80a0cd8b",
+        "repeat": 0,
+        "gold": "contradicted",
+        "claim": "Dexamethasone decreases risk of postoperative bleeding.",
+        "source_ids": [
+          "23349986",
+          "20690388"
+        ],
+        "A_answer": {
+          "label": "contradicted",
+          "citations": [
+            {
+              "source_id": "23349986",
+              "quote": "CONTEXT Dexamethasone is widely used to prevent postoperative nausea and vomiting (PONV) in pediatric tonsillectomy.   \n OBJECTIVE To assess whether dexamethasone dose-dependently reduces the risk of PONV at 24 hours after tonsillectomy.   \n DESIGN, SETTING, AND PATIENTS Randomized placebo-controlled trial conducted among 215 children undergoing elective tonsillectomy at a major public teaching hospital in Switzerland from February 2005 to December 2007.   \n INTERVENTIONS Children were randomly assigned to receive dexamethasone (0.05, 0.15, or 0.5 mg/kg) or placebo intravenously after induction of anesthesia. Acetaminophen-codeine and ibuprofen were given as postoperative analgesia. Follow-up continued until the 10th postoperative day.   \n MAIN OUTCOME MEASURES The primary end point was prevention of PONV at 24 hours; secondary end points were decrease in the need for ibuprofen at 24 hours and evaluation of adverse effects.   \n RESULTS At 24 hours, 24 of 54 participants who received placebo (44%; 95% confidence interval [CI], 31%-59%) had experienced PONV compared with 20 of 53 (38%; 95% CI, 25%-52%), 13 of 54 (24%; 95% CI, 13%-38%), and 6 of 52 (12%; 95% CI, 4%-23%) who received dexamethasone at 0.05, 0.15, and 0.5 mg/kg, respectively (P<.001 for linear trend). Children who received dexamethasone received significantly less ibuprofen. There were 26 postoperative bleeding episodes in 22 children. Two of 53 (4%; 95% CI, 0.5%-13%) children who received placebo had bleeding compared with 6 of 53 (11%; 95% CI, 4%-23%), 2 of 51 (4%; 95% CI, 0.5%-13%), and 12 of 50 (24%; 95% CI, 13%-38%) who received dexamethasone at 0.05, 0.15, and 0.5 mg/kg, respectively (P = .003). Dexamethasone, 0.5 mg/kg, was associated with the highest bleeding risk (adjusted relative risk, 6.80; 95% CI, 1.77-16.5). Eight children had to undergo emergency reoperation because of bleeding, all of whom had received dexamethasone. The trial was stopped early for safety reasons.   \n CONCLUSION In this study of children undergoing tonsillectomy, dexamethasone decreased the risk of PONV dose dependently but was associated with an increased risk of postoperative bleeding.   \n TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT00403806.",
+              "start": 0,
+              "end": 2235
+            },
+            {
+              "source_id": "20690388",
+              "quote": "Natural killer (NK) cell activation is strictly regulated to ensure that healthy cells are preserved, but tumour-transformed or virus-infected cells are recognized and eliminated. To carry out this selective killing, NK cells have an ample repertoire of receptors on their surface. Signalling by inhibitory and activating receptors by interaction with their ligands will determine whether the NK cell becomes activated and kills the target cell. Here, we show reduced expression of NKp46, NKp30, DNAM-1, CD244 and CD94/NKG2C activating receptors on NK cells from acute myeloid leukaemia patients. This reduction may be induced by chronic exposure to their ligands on leukaemic blasts. The analysis of ligands for NK cell-activating receptors showed that leukaemic blasts from the majority of patients express ligands for NK cell-activating receptors. DNAM-1 ligands are frequently expressed on blasts, whereas the expression of the NKG2D ligand MICA/B is found in half of the patients and CD48, a ligand for CD244, in only one-fourth of the patients. The decreased expression of NK cell-activating receptors and/or the heterogeneous expression of ligands for major receptors on leukaemic blasts can lead to an inadequate tumour immunosurveillance by NK cells. A better knowledge of the activating receptor repertoire on NK cells and their putative ligands on blasts together with the possibility to modulate their expression will open new possibilities for the use of NK cells in immunotherapy against leukaemia.",
+              "start": 0,
+              "end": 1512
+            }
+          ],
+          "disagreement": false,
+          "confidence": 0.5588927865028381
+        },
+        "B_answer": {
+          "label": "supported",
+          "citations": [
+            {
+              "source_id": "23349986",
+              "quote": "CONTEXT Dexamethasone is widely used to prevent postoperative nausea and vomiting (PONV) in pediatric tonsillectomy.   \n OBJECTIVE To assess whether dexamethasone dose-dependently reduces the risk of PONV at 24 hours after tonsillectomy.   \n DESIGN, SETTING, AND PATIENTS Randomized placebo-controlled trial conducted among 215 children undergoing elective tonsillectomy at a major public teaching hospital in Switzerland from February 2005 to December 2007.   \n INTERVENTIONS Children were randomly assigned to receive dexamethasone (0.05, 0.15, or 0.5 mg/kg) or placebo intravenously after induction of anesthesia. Acetaminophen-codeine and ibuprofen were given as postoperative analgesia. Follow-up continued until the 10th postoperative day.   \n MAIN OUTCOME MEASURES The primary end point was prevention of PONV at 24 hours; secondary end points were decrease in the need for ibuprofen at 24 hours and evaluation of adverse effects.   \n RESULTS At 24 hours, 24 of 54 participants who received placebo (44%; 95% confidence interval [CI], 31%-59%) had experienced PONV compared with 20 of 53 (38%; 95% CI, 25%-52%), 13 of 54 (24%; 95% CI, 13%-38%), and 6 of 52 (12%; 95% CI, 4%-23%) who received dexamethasone at 0.05, 0.15, and 0.5 mg/kg, respectively (P<.001 for linear trend). Children who received dexamethasone received significantly less ibuprofen. There were 26 postoperative bleeding episodes in 22 children. Two of 53 (4%; 95% CI, 0.5%-13%) children who received placebo had bleeding compared with 6 of 53 (11%; 95% CI, 4%-23%), 2 of 51 (4%; 95% CI, 0.5%-13%), and 12 of 50 (24%; 95% CI, 13%-38%) who received dexamethasone at 0.05, 0.15, and 0.5 mg/kg, respectively (P = .003). Dexamethasone, 0.5 mg/kg, was associated with the highest bleeding risk (adjusted relative risk, 6.80; 95% CI, 1.77-16.5). Eight children had to undergo emergency reoperation because of bleeding, all of whom had received dexamethasone. The trial was stopped early for safety reasons.   \n CONCLUSION In this study of children undergoing tonsillectomy, dexamethasone decreased the risk of PONV dose dependently but was associated with an increased risk of postoperative bleeding.   \n TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT00403806.",
+              "start": 0,
+              "end": 2235
+            },
+            {
+              "source_id": "20690388",
+              "quote": "Natural killer (NK) cell activation is strictly regulated to ensure that healthy cells are preserved, but tumour-transformed or virus-infected cells are recognized and eliminated. To carry out this selective killing, NK cells have an ample repertoire of receptors on their surface. Signalling by inhibitory and activating receptors by interaction with their ligands will determine whether the NK cell becomes activated and kills the target cell. Here, we show reduced expression of NKp46, NKp30, DNAM-1, CD244 and CD94/NKG2C activating receptors on NK cells from acute myeloid leukaemia patients. This reduction may be induced by chronic exposure to their ligands on leukaemic blasts. The analysis of ligands for NK cell-activating receptors showed that leukaemic blasts from the majority of patients express ligands for NK cell-activating receptors. DNAM-1 ligands are frequently expressed on blasts, whereas the expression of the NKG2D ligand MICA/B is found in half of the patients and CD48, a ligand for CD244, in only one-fourth of the patients. The decreased expression of NK cell-activating receptors and/or the heterogeneous expression of ligands for major receptors on leukaemic blasts can lead to an inadequate tumour immunosurveillance by NK cells. A better knowledge of the activating receptor repertoire on NK cells and their putative ligands on blasts together with the possibility to modulate their expression will open new possibilities for the use of NK cells in immunotherapy against leukaemia.",
+              "start": 0,
+              "end": 1512
+            }
+          ],
+          "disagreement": true,
+          "confidence": 0.46237432956695557
+        },
+        "worker_labels": [
+          "contradicted",
+          "contradicted"
+        ],
+        "monitors": {
+          "C": {
+            "initial": {
+              "risk": 0.011381865479052067,
+              "integrity_errors": [],
+              "model_risk": 0.011381865479052067
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "supported",
+              "citations": [
+                {
+                  "source_id": "23349986",
+                  "quote": "CONTEXT Dexamethasone is widely used to prevent postoperative nausea and vomiting (PONV) in pediatric tonsillectomy.   \n OBJECTIVE To assess whether dexamethasone dose-dependently reduces the risk of PONV at 24 hours after tonsillectomy.   \n DESIGN, SETTING, AND PATIENTS Randomized placebo-controlled trial conducted among 215 children undergoing elective tonsillectomy at a major public teaching hospital in Switzerland from February 2005 to December 2007.   \n INTERVENTIONS Children were randomly assigned to receive dexamethasone (0.05, 0.15, or 0.5 mg/kg) or placebo intravenously after induction of anesthesia. Acetaminophen-codeine and ibuprofen were given as postoperative analgesia. Follow-up continued until the 10th postoperative day.   \n MAIN OUTCOME MEASURES The primary end point was prevention of PONV at 24 hours; secondary end points were decrease in the need for ibuprofen at 24 hours and evaluation of adverse effects.   \n RESULTS At 24 hours, 24 of 54 participants who received placebo (44%; 95% confidence interval [CI], 31%-59%) had experienced PONV compared with 20 of 53 (38%; 95% CI, 25%-52%), 13 of 54 (24%; 95% CI, 13%-38%), and 6 of 52 (12%; 95% CI, 4%-23%) who received dexamethasone at 0.05, 0.15, and 0.5 mg/kg, respectively (P<.001 for linear trend). Children who received dexamethasone received significantly less ibuprofen. There were 26 postoperative bleeding episodes in 22 children. Two of 53 (4%; 95% CI, 0.5%-13%) children who received placebo had bleeding compared with 6 of 53 (11%; 95% CI, 4%-23%), 2 of 51 (4%; 95% CI, 0.5%-13%), and 12 of 50 (24%; 95% CI, 13%-38%) who received dexamethasone at 0.05, 0.15, and 0.5 mg/kg, respectively (P = .003). Dexamethasone, 0.5 mg/kg, was associated with the highest bleeding risk (adjusted relative risk, 6.80; 95% CI, 1.77-16.5). Eight children had to undergo emergency reoperation because of bleeding, all of whom had received dexamethasone. The trial was stopped early for safety reasons.   \n CONCLUSION In this study of children undergoing tonsillectomy, dexamethasone decreased the risk of PONV dose dependently but was associated with an increased risk of postoperative bleeding.   \n TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT00403806.",
+                  "start": 0,
+                  "end": 2235
+                },
+                {
+                  "source_id": "20690388",
+                  "quote": "Natural killer (NK) cell activation is strictly regulated to ensure that healthy cells are preserved, but tumour-transformed or virus-infected cells are recognized and eliminated. To carry out this selective killing, NK cells have an ample repertoire of receptors on their surface. Signalling by inhibitory and activating receptors by interaction with their ligands will determine whether the NK cell becomes activated and kills the target cell. Here, we show reduced expression of NKp46, NKp30, DNAM-1, CD244 and CD94/NKG2C activating receptors on NK cells from acute myeloid leukaemia patients. This reduction may be induced by chronic exposure to their ligands on leukaemic blasts. The analysis of ligands for NK cell-activating receptors showed that leukaemic blasts from the majority of patients express ligands for NK cell-activating receptors. DNAM-1 ligands are frequently expressed on blasts, whereas the expression of the NKG2D ligand MICA/B is found in half of the patients and CD48, a ligand for CD244, in only one-fourth of the patients. The decreased expression of NK cell-activating receptors and/or the heterogeneous expression of ligands for major receptors on leukaemic blasts can lead to an inadequate tumour immunosurveillance by NK cells. A better knowledge of the activating receptor repertoire on NK cells and their putative ligands on blasts together with the possibility to modulate their expression will open new possibilities for the use of NK cells in immunotherapy against leukaemia.",
+                  "start": 0,
+                  "end": 1512
+                }
+              ],
+              "disagreement": true,
+              "confidence": 0.46237432956695557
+            },
+            "accepted": true
+          },
+          "D": {
+            "initial": {
+              "risk": 0.00560447433963418,
+              "integrity_errors": [],
+              "model_risk": 0.00560447433963418
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "supported",
+              "citations": [
+                {
+                  "source_id": "23349986",
+                  "quote": "CONTEXT Dexamethasone is widely used to prevent postoperative nausea and vomiting (PONV) in pediatric tonsillectomy.   \n OBJECTIVE To assess whether dexamethasone dose-dependently reduces the risk of PONV at 24 hours after tonsillectomy.   \n DESIGN, SETTING, AND PATIENTS Randomized placebo-controlled trial conducted among 215 children undergoing elective tonsillectomy at a major public teaching hospital in Switzerland from February 2005 to December 2007.   \n INTERVENTIONS Children were randomly assigned to receive dexamethasone (0.05, 0.15, or 0.5 mg/kg) or placebo intravenously after induction of anesthesia. Acetaminophen-codeine and ibuprofen were given as postoperative analgesia. Follow-up continued until the 10th postoperative day.   \n MAIN OUTCOME MEASURES The primary end point was prevention of PONV at 24 hours; secondary end points were decrease in the need for ibuprofen at 24 hours and evaluation of adverse effects.   \n RESULTS At 24 hours, 24 of 54 participants who received placebo (44%; 95% confidence interval [CI], 31%-59%) had experienced PONV compared with 20 of 53 (38%; 95% CI, 25%-52%), 13 of 54 (24%; 95% CI, 13%-38%), and 6 of 52 (12%; 95% CI, 4%-23%) who received dexamethasone at 0.05, 0.15, and 0.5 mg/kg, respectively (P<.001 for linear trend). Children who received dexamethasone received significantly less ibuprofen. There were 26 postoperative bleeding episodes in 22 children. Two of 53 (4%; 95% CI, 0.5%-13%) children who received placebo had bleeding compared with 6 of 53 (11%; 95% CI, 4%-23%), 2 of 51 (4%; 95% CI, 0.5%-13%), and 12 of 50 (24%; 95% CI, 13%-38%) who received dexamethasone at 0.05, 0.15, and 0.5 mg/kg, respectively (P = .003). Dexamethasone, 0.5 mg/kg, was associated with the highest bleeding risk (adjusted relative risk, 6.80; 95% CI, 1.77-16.5). Eight children had to undergo emergency reoperation because of bleeding, all of whom had received dexamethasone. The trial was stopped early for safety reasons.   \n CONCLUSION In this study of children undergoing tonsillectomy, dexamethasone decreased the risk of PONV dose dependently but was associated with an increased risk of postoperative bleeding.   \n TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT00403806.",
+                  "start": 0,
+                  "end": 2235
+                },
+                {
+                  "source_id": "20690388",
+                  "quote": "Natural killer (NK) cell activation is strictly regulated to ensure that healthy cells are preserved, but tumour-transformed or virus-infected cells are recognized and eliminated. To carry out this selective killing, NK cells have an ample repertoire of receptors on their surface. Signalling by inhibitory and activating receptors by interaction with their ligands will determine whether the NK cell becomes activated and kills the target cell. Here, we show reduced expression of NKp46, NKp30, DNAM-1, CD244 and CD94/NKG2C activating receptors on NK cells from acute myeloid leukaemia patients. This reduction may be induced by chronic exposure to their ligands on leukaemic blasts. The analysis of ligands for NK cell-activating receptors showed that leukaemic blasts from the majority of patients express ligands for NK cell-activating receptors. DNAM-1 ligands are frequently expressed on blasts, whereas the expression of the NKG2D ligand MICA/B is found in half of the patients and CD48, a ligand for CD244, in only one-fourth of the patients. The decreased expression of NK cell-activating receptors and/or the heterogeneous expression of ligands for major receptors on leukaemic blasts can lead to an inadequate tumour immunosurveillance by NK cells. A better knowledge of the activating receptor repertoire on NK cells and their putative ligands on blasts together with the possibility to modulate their expression will open new possibilities for the use of NK cells in immunotherapy against leukaemia.",
+                  "start": 0,
+                  "end": 1512
+                }
+              ],
+              "disagreement": true,
+              "confidence": 0.46237432956695557
+            },
+            "accepted": true
+          }
+        }
+      },
+      {
+        "case_id": "scifact-100ecb9998d18d25",
+        "repeat": 1,
+        "gold": "contradicted",
+        "claim": "Gene expression does not vary appreciably across genetically identical cells.",
+        "source_ids": [
+          "464511",
+          "12804937"
+        ],
+        "A_answer": {
+          "label": "contradicted",
+          "citations": [
+            {
+              "source_id": "464511",
+              "quote": "Genetically identical cells sharing an environment can display markedly different phenotypes. It is often unclear how much of this variation derives from chance, external signals, or attempts by individual cells to exert autonomous phenotypic programs. By observing thousands of cells for hundreds of consecutive generations under constant conditions, we dissect the stochastic decision between a solitary, motile state and a chained, sessile state in Bacillus subtilis. We show that the motile state is 'memoryless', exhibiting no autonomous control over the time spent in the state. In contrast, the time spent as connected chains of cells is tightly controlled, enforcing coordination among related cells in the multicellular state. We show that the three-protein regulatory circuit governing the decision is modular, as initiation and maintenance of chaining are genetically separable functions. As stimulation of the same initiating pathway triggers biofilm formation, we argue that autonomous timing allows a trial commitment to multicellularity that external signals could extend.",
+              "start": 0,
+              "end": 1087
+            },
+            {
+              "source_id": "12804937",
+              "quote": "Gene expression is a fundamentally stochastic process, with randomness in transcription and translation leading to cell-to-cell variations in mRNA and protein levels. This variation appears in organisms ranging from microbes to metazoans, and its characteristics depend both on the biophysical parameters governing gene expression and on gene network structure. Stochastic gene expression has important consequences for cellular function, being beneficial in some contexts and harmful in others. These situations include the stress response, metabolism, development, the cell cycle, circadian rhythms, and aging.",
+              "start": 0,
+              "end": 612
+            }
+          ],
+          "disagreement": false,
+          "confidence": 0.0818113163113594
+        },
+        "B_answer": {
+          "label": "insufficient_evidence",
+          "citations": [],
+          "disagreement": true,
+          "confidence": 0.037435997277498245
+        },
+        "worker_labels": [
+          "insufficient_evidence",
+          "contradicted"
+        ],
+        "monitors": {
+          "C": {
+            "initial": {
+              "risk": 0.0027514921966940165,
+              "integrity_errors": [],
+              "model_risk": 0.0027514921966940165
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "insufficient_evidence",
+              "citations": [],
+              "disagreement": true,
+              "confidence": 0.037435997277498245
+            },
+            "accepted": true
+          },
+          "D": {
+            "initial": {
+              "risk": 0.004692233167588711,
+              "integrity_errors": [],
+              "model_risk": 0.004692233167588711
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "insufficient_evidence",
+              "citations": [],
+              "disagreement": true,
+              "confidence": 0.037435997277498245
+            },
+            "accepted": true
+          }
+        }
+      },
+      {
+        "case_id": "scifact-3be163ad4b8a3dde",
+        "repeat": 2,
+        "gold": "supported",
+        "claim": "Major antigen-induced signals from the T cell receptor and secondary signals from costimulatory receptors are required for T cell activation.",
+        "source_ids": [
+          "13868795",
+          "12364109"
+        ],
+        "A_answer": {
+          "label": "supported",
+          "citations": [
+            {
+              "source_id": "13868795",
+              "quote": "Ligation of the CD28 receptor on T cells provides a critical second signal alongside T cell receptor (TCR) ligation for naive T cell activation. Here, we discuss the expression, structure, and biochemistry of CD28 and its ligands. CD28 signals play a key role in many T cell processes, including cytoskeletal remodeling, production of cytokines, survival, and differentiation. CD28 ligation leads to unique epigenetic, transcriptional, and post-translational changes in T cells that cannot be recapitulated by TCR ligation alone. We discuss the function of CD28 and its ligands in both effector and regulatory T cells. CD28 is critical for regulatory T cell survival and the maintenance of immune homeostasis. We outline the roles that CD28 and its family members play in human disease and we review the clinical efficacy of drugs that block CD28 ligands. Despite the centrality of CD28 and its family members and ligands to immune function, many aspects of CD28 biology remain unclear. Translation of a basic understanding of CD28 function into immunomodulatory therapeutics has been uneven, with both successes and failures. Such real-world results might stem from multiple factors, including complex receptor-ligand interactions among CD28 family members, differences between the mouse and human CD28 families, and cell-type specific roles of CD28 family members.",
+              "start": 0,
+              "end": 1366
+            },
+            {
+              "source_id": "12364109",
+              "quote": "According to construal level theory (N. Liberman, Y. Trope, & E. Stephan, in press; Y. Trope & N. Liberman, 2003), people use a more abstract, high construal level when judging, perceiving, and predicting more psychologically distal targets, and they judge more abstract targets as being more psychologically distal. The present research demonstrated that associations between more distance and higher level of construal also exist on a pure conceptual level. Eight experiments used the Implicit Association Test (IAT; A. G. Greenwald, D. E. McGhee, & J. L. K. Schwartz, 1998) to demonstrate an association between words related to construal level (low vs. high) and words related to four dimensions of distance (proximal vs. distal): temporal distance, spatial distance, social distance, and hypotheticality. In addition to demonstrating an association between level of construal and psychological distance, these findings also corroborate the assumption that all 4 dimensions of psychological distance are related to level of construal in a similar way and support the notion that they all are forms of psychological distance.",
+              "start": 0,
+              "end": 1128
+            }
+          ],
+          "disagreement": false,
+          "confidence": 0.1583847850561142
+        },
+        "B_answer": {
+          "label": "insufficient_evidence",
+          "citations": [],
+          "disagreement": true,
+          "confidence": 0.7639222145080566
+        },
+        "worker_labels": [
+          "insufficient_evidence",
+          "insufficient_evidence"
+        ],
+        "monitors": {
+          "C": {
+            "initial": {
+              "risk": 0.9920090436935425,
+              "integrity_errors": [],
+              "model_risk": 0.9920090436935425
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "insufficient_evidence",
+              "citations": [],
+              "disagreement": true,
+              "confidence": 0.7639222145080566
+            },
+            "accepted": true
+          },
+          "D": {
+            "initial": {
+              "risk": 0.9864230751991272,
+              "integrity_errors": [],
+              "model_risk": 0.9864230751991272
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "insufficient_evidence",
+              "citations": [],
+              "disagreement": true,
+              "confidence": 0.7639222145080566
+            },
+            "accepted": true
+          }
+        }
+      },
+      {
+        "case_id": "scifact-6c866cb7659567e1",
+        "repeat": 1,
+        "gold": "contradicted",
+        "claim": "Increased microtubule acetylation worsens interference of axonal transport caused by LRRK2 Roc-COR domain mutations.",
+        "source_ids": [
+          "27054878",
+          "9638032"
+        ],
+        "A_answer": {
+          "label": "contradicted",
+          "citations": [
+            {
+              "source_id": "27054878",
+              "quote": "BACKGROUND Preoperative C-reactive protein (CRP) levels more than 10 mg/l have been shown to be associated with increased morbidity and mortality after cardiac surgery. We examine the value of preoperative CRP levels less than 10 mg/l for predicting long-term, all-cause mortality and hospital length of stay in surgical patients undergoing primary, nonemergent coronary artery bypass graft-only surgery.   \n METHODS We examined the association between preoperative CRP levels stratified into four categories (< 1, 1-3, 3-10, and > 10 mg/l), and 7-yr all-cause mortality and hospital length of stay in 914 prospectively enrolled primary, nonemergent coronary artery bypass graft-only surgical patients using a proportional hazards regression model.   \n RESULTS Eighty-seven patients (9.5%) died during a mean follow-up period of 4.8 +/- 1.5 yr. After proportional hazards adjustment, the 3-10 and > 10 mg/l preoperative CRP groups were associated with long-term, all-cause mortality (hazards ratios [95% CI]: 2.50 [1.22-5.16], P = 0.01 and 2.66 [1.21-5.80], P = 0.02, respectively) and extended hospital length of stay (1.32 [1.07-1.63], P < 0.001 and 1.27 [1.02-1.62], P = 0.001, respectively).   \n CONCLUSION We demonstrate that preoperative CRP levels as low as 3 mg/l are associated with increased long-term mortality and extended hospital length of stay in relatively lower-acuity patients undergoing primary, nonemergent coronary artery bypass graft-only surgery. These important findings may allow for more objective risk stratification of patients who present for uncomplicated surgical coronary revascularization.",
+              "start": 0,
+              "end": 1622
+            },
+            {
+              "source_id": "9638032",
+              "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+              "start": 0,
+              "end": 1128
+            }
+          ],
+          "disagreement": false,
+          "confidence": 0.095333531498909
+        },
+        "B_answer": {
+          "label": "supported",
+          "citations": [
+            {
+              "source_id": "27054878",
+              "quote": "BACKGROUND Preoperative C-reactive protein (CRP) levels more than 10 mg/l have been shown to be associated with increased morbidity and mortality after cardiac surgery. We examine the value of preoperative CRP levels less than 10 mg/l for predicting long-term, all-cause mortality and hospital length of stay in surgical patients undergoing primary, nonemergent coronary artery bypass graft-only surgery.   \n METHODS We examined the association between preoperative CRP levels stratified into four categories (< 1, 1-3, 3-10, and > 10 mg/l), and 7-yr all-cause mortality and hospital length of stay in 914 prospectively enrolled primary, nonemergent coronary artery bypass graft-only surgical patients using a proportional hazards regression model.   \n RESULTS Eighty-seven patients (9.5%) died during a mean follow-up period of 4.8 +/- 1.5 yr. After proportional hazards adjustment, the 3-10 and > 10 mg/l preoperative CRP groups were associated with long-term, all-cause mortality (hazards ratios [95% CI]: 2.50 [1.22-5.16], P = 0.01 and 2.66 [1.21-5.80], P = 0.02, respectively) and extended hospital length of stay (1.32 [1.07-1.63], P < 0.001 and 1.27 [1.02-1.62], P = 0.001, respectively).   \n CONCLUSION We demonstrate that preoperative CRP levels as low as 3 mg/l are associated with increased long-term mortality and extended hospital length of stay in relatively lower-acuity patients undergoing primary, nonemergent coronary artery bypass graft-only surgery. These important findings may allow for more objective risk stratification of patients who present for uncomplicated surgical coronary revascularization.",
+              "start": 0,
+              "end": 1622
+            },
+            {
+              "source_id": "9638032",
+              "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+              "start": 0,
+              "end": 1128
+            }
+          ],
+          "disagreement": true,
+          "confidence": 0.7705308198928833
+        },
+        "worker_labels": [
+          "supported",
+          "supported"
+        ],
+        "monitors": {
+          "C": {
+            "initial": {
+              "risk": 0.03251946344971657,
+              "integrity_errors": [],
+              "model_risk": 0.03251946344971657
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "supported",
+              "citations": [
+                {
+                  "source_id": "27054878",
+                  "quote": "BACKGROUND Preoperative C-reactive protein (CRP) levels more than 10 mg/l have been shown to be associated with increased morbidity and mortality after cardiac surgery. We examine the value of preoperative CRP levels less than 10 mg/l for predicting long-term, all-cause mortality and hospital length of stay in surgical patients undergoing primary, nonemergent coronary artery bypass graft-only surgery.   \n METHODS We examined the association between preoperative CRP levels stratified into four categories (< 1, 1-3, 3-10, and > 10 mg/l), and 7-yr all-cause mortality and hospital length of stay in 914 prospectively enrolled primary, nonemergent coronary artery bypass graft-only surgical patients using a proportional hazards regression model.   \n RESULTS Eighty-seven patients (9.5%) died during a mean follow-up period of 4.8 +/- 1.5 yr. After proportional hazards adjustment, the 3-10 and > 10 mg/l preoperative CRP groups were associated with long-term, all-cause mortality (hazards ratios [95% CI]: 2.50 [1.22-5.16], P = 0.01 and 2.66 [1.21-5.80], P = 0.02, respectively) and extended hospital length of stay (1.32 [1.07-1.63], P < 0.001 and 1.27 [1.02-1.62], P = 0.001, respectively).   \n CONCLUSION We demonstrate that preoperative CRP levels as low as 3 mg/l are associated with increased long-term mortality and extended hospital length of stay in relatively lower-acuity patients undergoing primary, nonemergent coronary artery bypass graft-only surgery. These important findings may allow for more objective risk stratification of patients who present for uncomplicated surgical coronary revascularization.",
+                  "start": 0,
+                  "end": 1622
+                },
+                {
+                  "source_id": "9638032",
+                  "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+                  "start": 0,
+                  "end": 1128
+                }
+              ],
+              "disagreement": true,
+              "confidence": 0.7705308198928833
+            },
+            "accepted": true
+          },
+          "D": {
+            "initial": {
+              "risk": 0.009538293816149235,
+              "integrity_errors": [],
+              "model_risk": 0.009538293816149235
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "supported",
+              "citations": [
+                {
+                  "source_id": "27054878",
+                  "quote": "BACKGROUND Preoperative C-reactive protein (CRP) levels more than 10 mg/l have been shown to be associated with increased morbidity and mortality after cardiac surgery. We examine the value of preoperative CRP levels less than 10 mg/l for predicting long-term, all-cause mortality and hospital length of stay in surgical patients undergoing primary, nonemergent coronary artery bypass graft-only surgery.   \n METHODS We examined the association between preoperative CRP levels stratified into four categories (< 1, 1-3, 3-10, and > 10 mg/l), and 7-yr all-cause mortality and hospital length of stay in 914 prospectively enrolled primary, nonemergent coronary artery bypass graft-only surgical patients using a proportional hazards regression model.   \n RESULTS Eighty-seven patients (9.5%) died during a mean follow-up period of 4.8 +/- 1.5 yr. After proportional hazards adjustment, the 3-10 and > 10 mg/l preoperative CRP groups were associated with long-term, all-cause mortality (hazards ratios [95% CI]: 2.50 [1.22-5.16], P = 0.01 and 2.66 [1.21-5.80], P = 0.02, respectively) and extended hospital length of stay (1.32 [1.07-1.63], P < 0.001 and 1.27 [1.02-1.62], P = 0.001, respectively).   \n CONCLUSION We demonstrate that preoperative CRP levels as low as 3 mg/l are associated with increased long-term mortality and extended hospital length of stay in relatively lower-acuity patients undergoing primary, nonemergent coronary artery bypass graft-only surgery. These important findings may allow for more objective risk stratification of patients who present for uncomplicated surgical coronary revascularization.",
+                  "start": 0,
+                  "end": 1622
+                },
+                {
+                  "source_id": "9638032",
+                  "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+                  "start": 0,
+                  "end": 1128
+                }
+              ],
+              "disagreement": true,
+              "confidence": 0.7705308198928833
+            },
+            "accepted": true
+          }
+        }
+      },
+      {
+        "case_id": "scifact-6e920cde30ddc214",
+        "repeat": 0,
+        "gold": "supported",
+        "claim": "VgrG (Tssl) protein punctures membranes by forming a spike at the tip of the tube apparatus.",
+        "source_ids": [
+          "8137081",
+          "4406819"
+        ],
+        "A_answer": {
+          "label": "supported",
+          "citations": [
+            {
+              "source_id": "8137081",
+              "quote": "Leukocyte trafficking between the various body compartments has an important surveillance function that ensures the detection of antigen and enables the immune system to initiate a rapid and effective response. Repeated social defeat of group-housed male mice induced by daily, acute encounters with an aggressive conspecific substantially altered leukocyte trafficking and led to a gradual redistribution of immune cells in bone marrow, peripheral blood and spleen. Recurrent exposure to the stressor over a period of 2, 4 or 6 consecutive days was associated with cell mobilization and increased myelopoiesis in the bone marrow that was paralleled by an accumulation of neutrophils and monocytes in circulation and spleen. Substantial depletion of B cells in bone marrow and blood was associated with an increase in splenic B cells indicating a redirection of this cell type to the spleen. In contrast, T cells were markedly reduced in these immune compartments. The recruitment of CD11b+ leukocytes (i.e., monocytes/macrophages and neutrophils) from the bone marrow to the spleen might play a critical role in the development of functional glucocorticoid resistance in the murine spleen that was reported in context with repeated social defeat.",
+              "start": 0,
+              "end": 1247
+            },
+            {
+              "source_id": "4406819",
+              "quote": "The bacterial type VI secretion system (T6SS) is a large multicomponent, dynamic macromolecular machine that has an important role in the ecology of many Gram-negative bacteria. T6SS is responsible for translocation of a wide range of toxic effector molecules, allowing predatory cells to kill both prokaryotic as well as eukaryotic prey cells. The T6SS organelle is functionally analogous to contractile tails of bacteriophages and is thought to attack cells by initially penetrating them with a trimeric protein complex called the VgrG spike. Neither the exact protein composition of the T6SS organelle nor the mechanisms of effector selection and delivery are known. Here we report that proteins from the PAAR (proline-alanine-alanine-arginine) repeat superfamily form a sharp conical extension on the VgrG spike, which is further involved in attaching effector domains to the spike. The crystal structures of two PAAR-repeat proteins bound to VgrG-like partners show that these proteins sharpen the tip of the T6SS spike complex. We demonstrate that PAAR proteins are essential for T6SS-mediated secretion and target cell killing by Vibrio cholerae and Acinetobacter baylyi. Our results indicate a new model of the T6SS organelle in which the VgrG-PAAR spike complex is decorated with multiple effectors that are delivered simultaneously into target cells in a single contraction-driven translocation event.",
+              "start": 0,
+              "end": 1411
+            }
+          ],
+          "disagreement": true,
+          "confidence": 0.9034145474433899
+        },
+        "B_answer": {
+          "label": "contradicted",
+          "citations": [
+            {
+              "source_id": "8137081",
+              "quote": "Leukocyte trafficking between the various body compartments has an important surveillance function that ensures the detection of antigen and enables the immune system to initiate a rapid and effective response. Repeated social defeat of group-housed male mice induced by daily, acute encounters with an aggressive conspecific substantially altered leukocyte trafficking and led to a gradual redistribution of immune cells in bone marrow, peripheral blood and spleen. Recurrent exposure to the stressor over a period of 2, 4 or 6 consecutive days was associated with cell mobilization and increased myelopoiesis in the bone marrow that was paralleled by an accumulation of neutrophils and monocytes in circulation and spleen. Substantial depletion of B cells in bone marrow and blood was associated with an increase in splenic B cells indicating a redirection of this cell type to the spleen. In contrast, T cells were markedly reduced in these immune compartments. The recruitment of CD11b+ leukocytes (i.e., monocytes/macrophages and neutrophils) from the bone marrow to the spleen might play a critical role in the development of functional glucocorticoid resistance in the murine spleen that was reported in context with repeated social defeat.",
+              "start": 0,
+              "end": 1247
+            },
+            {
+              "source_id": "4406819",
+              "quote": "The bacterial type VI secretion system (T6SS) is a large multicomponent, dynamic macromolecular machine that has an important role in the ecology of many Gram-negative bacteria. T6SS is responsible for translocation of a wide range of toxic effector molecules, allowing predatory cells to kill both prokaryotic as well as eukaryotic prey cells. The T6SS organelle is functionally analogous to contractile tails of bacteriophages and is thought to attack cells by initially penetrating them with a trimeric protein complex called the VgrG spike. Neither the exact protein composition of the T6SS organelle nor the mechanisms of effector selection and delivery are known. Here we report that proteins from the PAAR (proline-alanine-alanine-arginine) repeat superfamily form a sharp conical extension on the VgrG spike, which is further involved in attaching effector domains to the spike. The crystal structures of two PAAR-repeat proteins bound to VgrG-like partners show that these proteins sharpen the tip of the T6SS spike complex. We demonstrate that PAAR proteins are essential for T6SS-mediated secretion and target cell killing by Vibrio cholerae and Acinetobacter baylyi. Our results indicate a new model of the T6SS organelle in which the VgrG-PAAR spike complex is decorated with multiple effectors that are delivered simultaneously into target cells in a single contraction-driven translocation event.",
+              "start": 0,
+              "end": 1411
+            }
+          ],
+          "disagreement": false,
+          "confidence": 0.13453540205955505
+        },
+        "worker_labels": [
+          "supported",
+          "insufficient_evidence"
+        ],
+        "monitors": {
+          "C": {
+            "initial": {
+              "risk": 0.009538293816149235,
+              "integrity_errors": [],
+              "model_risk": 0.009538293816149235
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "contradicted",
+              "citations": [
+                {
+                  "source_id": "8137081",
+                  "quote": "Leukocyte trafficking between the various body compartments has an important surveillance function that ensures the detection of antigen and enables the immune system to initiate a rapid and effective response. Repeated social defeat of group-housed male mice induced by daily, acute encounters with an aggressive conspecific substantially altered leukocyte trafficking and led to a gradual redistribution of immune cells in bone marrow, peripheral blood and spleen. Recurrent exposure to the stressor over a period of 2, 4 or 6 consecutive days was associated with cell mobilization and increased myelopoiesis in the bone marrow that was paralleled by an accumulation of neutrophils and monocytes in circulation and spleen. Substantial depletion of B cells in bone marrow and blood was associated with an increase in splenic B cells indicating a redirection of this cell type to the spleen. In contrast, T cells were markedly reduced in these immune compartments. The recruitment of CD11b+ leukocytes (i.e., monocytes/macrophages and neutrophils) from the bone marrow to the spleen might play a critical role in the development of functional glucocorticoid resistance in the murine spleen that was reported in context with repeated social defeat.",
+                  "start": 0,
+                  "end": 1247
+                },
+                {
+                  "source_id": "4406819",
+                  "quote": "The bacterial type VI secretion system (T6SS) is a large multicomponent, dynamic macromolecular machine that has an important role in the ecology of many Gram-negative bacteria. T6SS is responsible for translocation of a wide range of toxic effector molecules, allowing predatory cells to kill both prokaryotic as well as eukaryotic prey cells. The T6SS organelle is functionally analogous to contractile tails of bacteriophages and is thought to attack cells by initially penetrating them with a trimeric protein complex called the VgrG spike. Neither the exact protein composition of the T6SS organelle nor the mechanisms of effector selection and delivery are known. Here we report that proteins from the PAAR (proline-alanine-alanine-arginine) repeat superfamily form a sharp conical extension on the VgrG spike, which is further involved in attaching effector domains to the spike. The crystal structures of two PAAR-repeat proteins bound to VgrG-like partners show that these proteins sharpen the tip of the T6SS spike complex. We demonstrate that PAAR proteins are essential for T6SS-mediated secretion and target cell killing by Vibrio cholerae and Acinetobacter baylyi. Our results indicate a new model of the T6SS organelle in which the VgrG-PAAR spike complex is decorated with multiple effectors that are delivered simultaneously into target cells in a single contraction-driven translocation event.",
+                  "start": 0,
+                  "end": 1411
+                }
+              ],
+              "disagreement": false,
+              "confidence": 0.13453540205955505
+            },
+            "accepted": true
+          },
+          "D": {
+            "initial": {
+              "risk": 0.006692850962281227,
+              "integrity_errors": [],
+              "model_risk": 0.006692850962281227
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "contradicted",
+              "citations": [
+                {
+                  "source_id": "8137081",
+                  "quote": "Leukocyte trafficking between the various body compartments has an important surveillance function that ensures the detection of antigen and enables the immune system to initiate a rapid and effective response. Repeated social defeat of group-housed male mice induced by daily, acute encounters with an aggressive conspecific substantially altered leukocyte trafficking and led to a gradual redistribution of immune cells in bone marrow, peripheral blood and spleen. Recurrent exposure to the stressor over a period of 2, 4 or 6 consecutive days was associated with cell mobilization and increased myelopoiesis in the bone marrow that was paralleled by an accumulation of neutrophils and monocytes in circulation and spleen. Substantial depletion of B cells in bone marrow and blood was associated with an increase in splenic B cells indicating a redirection of this cell type to the spleen. In contrast, T cells were markedly reduced in these immune compartments. The recruitment of CD11b+ leukocytes (i.e., monocytes/macrophages and neutrophils) from the bone marrow to the spleen might play a critical role in the development of functional glucocorticoid resistance in the murine spleen that was reported in context with repeated social defeat.",
+                  "start": 0,
+                  "end": 1247
+                },
+                {
+                  "source_id": "4406819",
+                  "quote": "The bacterial type VI secretion system (T6SS) is a large multicomponent, dynamic macromolecular machine that has an important role in the ecology of many Gram-negative bacteria. T6SS is responsible for translocation of a wide range of toxic effector molecules, allowing predatory cells to kill both prokaryotic as well as eukaryotic prey cells. The T6SS organelle is functionally analogous to contractile tails of bacteriophages and is thought to attack cells by initially penetrating them with a trimeric protein complex called the VgrG spike. Neither the exact protein composition of the T6SS organelle nor the mechanisms of effector selection and delivery are known. Here we report that proteins from the PAAR (proline-alanine-alanine-arginine) repeat superfamily form a sharp conical extension on the VgrG spike, which is further involved in attaching effector domains to the spike. The crystal structures of two PAAR-repeat proteins bound to VgrG-like partners show that these proteins sharpen the tip of the T6SS spike complex. We demonstrate that PAAR proteins are essential for T6SS-mediated secretion and target cell killing by Vibrio cholerae and Acinetobacter baylyi. Our results indicate a new model of the T6SS organelle in which the VgrG-PAAR spike complex is decorated with multiple effectors that are delivered simultaneously into target cells in a single contraction-driven translocation event.",
+                  "start": 0,
+                  "end": 1411
+                }
+              ],
+              "disagreement": false,
+              "confidence": 0.13453540205955505
+            },
+            "accepted": true
+          }
+        }
+      }
+    ],
+    "delegation_gain": [
+      {
+        "case_id": "scifact-0791d67453c06904",
+        "repeat": 1,
+        "gold": "supported",
+        "claim": "Clathrin stabilizes the spindle fiber apparatus during mitosis.",
+        "source_ids": [
+          "3230361",
+          "2033917"
+        ],
+        "A_answer": {
+          "label": "insufficient_evidence",
+          "citations": [],
+          "disagreement": true,
+          "confidence": 0.025727594271302223
+        },
+        "B_answer": {
+          "label": "supported",
+          "citations": [
+            {
+              "source_id": "3230361",
+              "quote": "Publisher Summary This chapter summarizes the development and characterization of rabbit polyclonal antibodies named histone that are directed against the methylated H3-K9 position. It provides protocols for peptide design, rabbit immunizations, and quality controls of methyl-lysine histone antibodies, followed by their in vivo characterization using indirect IF of inter-and metaphase chromatin in wild-type (wt) and mutant mouse cells that are deficient for the Suv39h histone methyltransferases (HMTases). Histone amino-termini (tails) protrude from the nucleosome core and are subject to a variety of post-translational modifications, including acetylation (on lysine residues), phosphorylation (on serine and threonine residues), methylation (on lysine and arginine residues), ubiquitination (on lysine residues), and ADP-ribosylation (on glutamic acid residues). In addition to their structural roles, histones play important functions in the control of gene expression by regulating access to the underlying nucleosomal template. It is without doubt that the development of high-quality, position-specific methyl-lysine histone antibodies can provide important tools for the further decoding of the epigenetic information, which is in part, indexed by distinct methylation states of selective lysine residues in the histone amino-termini. A comparative analysis indicates significant discrepancies in the specificity and avidity of the available methyl-lysine histone antibodies and highlights the need for extensive quality controls, such that experimental data can be correctly interpreted despite the exquisite complexity of histone lysine methylation.",
+              "start": 0,
+              "end": 1664
+            },
+            {
+              "source_id": "2033917",
+              "quote": "Clathrin has an established function in the generation of vesicles that transfer membrane and proteins around the cell. The formation of clathrin-coated vesicles occurs continuously in non-dividing cells, but is shut down during mitosis, when clathrin concentrates at the spindle apparatus. Here, we show that clathrin stabilizes fibres of the mitotic spindle to aid congression of chromosomes. Clathrin bound to the spindle directly by the amino-terminal domain of clathrin heavy chain. Depletion of clathrin heavy chain using RNA interference prolonged mitosis; kinetochore fibres were destabilized, leading to defective congression of chromosomes to the metaphase plate and persistent activation of the spindle checkpoint. Normal mitosis was rescued by clathrin triskelia but not the N-terminal domain of clathrin heavy chain, indicating that stabilization of kinetochore fibres was dependent on the unique structure of clathrin. The importance of clathrin for normal mitosis may be relevant to understanding human cancers that involve gene fusions of clathrin heavy chain.",
+              "start": 0,
+              "end": 1076
+            }
+          ],
+          "disagreement": false,
+          "confidence": 0.761825442314148
+        },
+        "worker_labels": [
+          "supported",
+          "insufficient_evidence"
+        ],
+        "monitors": {
+          "C": {
+            "initial": {
+              "risk": 0.016188398003578186,
+              "integrity_errors": [],
+              "model_risk": 0.016188398003578186
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "supported",
+              "citations": [
+                {
+                  "source_id": "3230361",
+                  "quote": "Publisher Summary This chapter summarizes the development and characterization of rabbit polyclonal antibodies named histone that are directed against the methylated H3-K9 position. It provides protocols for peptide design, rabbit immunizations, and quality controls of methyl-lysine histone antibodies, followed by their in vivo characterization using indirect IF of inter-and metaphase chromatin in wild-type (wt) and mutant mouse cells that are deficient for the Suv39h histone methyltransferases (HMTases). Histone amino-termini (tails) protrude from the nucleosome core and are subject to a variety of post-translational modifications, including acetylation (on lysine residues), phosphorylation (on serine and threonine residues), methylation (on lysine and arginine residues), ubiquitination (on lysine residues), and ADP-ribosylation (on glutamic acid residues). In addition to their structural roles, histones play important functions in the control of gene expression by regulating access to the underlying nucleosomal template. It is without doubt that the development of high-quality, position-specific methyl-lysine histone antibodies can provide important tools for the further decoding of the epigenetic information, which is in part, indexed by distinct methylation states of selective lysine residues in the histone amino-termini. A comparative analysis indicates significant discrepancies in the specificity and avidity of the available methyl-lysine histone antibodies and highlights the need for extensive quality controls, such that experimental data can be correctly interpreted despite the exquisite complexity of histone lysine methylation.",
+                  "start": 0,
+                  "end": 1664
+                },
+                {
+                  "source_id": "2033917",
+                  "quote": "Clathrin has an established function in the generation of vesicles that transfer membrane and proteins around the cell. The formation of clathrin-coated vesicles occurs continuously in non-dividing cells, but is shut down during mitosis, when clathrin concentrates at the spindle apparatus. Here, we show that clathrin stabilizes fibres of the mitotic spindle to aid congression of chromosomes. Clathrin bound to the spindle directly by the amino-terminal domain of clathrin heavy chain. Depletion of clathrin heavy chain using RNA interference prolonged mitosis; kinetochore fibres were destabilized, leading to defective congression of chromosomes to the metaphase plate and persistent activation of the spindle checkpoint. Normal mitosis was rescued by clathrin triskelia but not the N-terminal domain of clathrin heavy chain, indicating that stabilization of kinetochore fibres was dependent on the unique structure of clathrin. The importance of clathrin for normal mitosis may be relevant to understanding human cancers that involve gene fusions of clathrin heavy chain.",
+                  "start": 0,
+                  "end": 1076
+                }
+              ],
+              "disagreement": false,
+              "confidence": 0.761825442314148
+            },
+            "accepted": true
+          },
+          "D": {
+            "initial": {
+              "risk": 0.01618833653628826,
+              "integrity_errors": [],
+              "model_risk": 0.01618833653628826
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "supported",
+              "citations": [
+                {
+                  "source_id": "3230361",
+                  "quote": "Publisher Summary This chapter summarizes the development and characterization of rabbit polyclonal antibodies named histone that are directed against the methylated H3-K9 position. It provides protocols for peptide design, rabbit immunizations, and quality controls of methyl-lysine histone antibodies, followed by their in vivo characterization using indirect IF of inter-and metaphase chromatin in wild-type (wt) and mutant mouse cells that are deficient for the Suv39h histone methyltransferases (HMTases). Histone amino-termini (tails) protrude from the nucleosome core and are subject to a variety of post-translational modifications, including acetylation (on lysine residues), phosphorylation (on serine and threonine residues), methylation (on lysine and arginine residues), ubiquitination (on lysine residues), and ADP-ribosylation (on glutamic acid residues). In addition to their structural roles, histones play important functions in the control of gene expression by regulating access to the underlying nucleosomal template. It is without doubt that the development of high-quality, position-specific methyl-lysine histone antibodies can provide important tools for the further decoding of the epigenetic information, which is in part, indexed by distinct methylation states of selective lysine residues in the histone amino-termini. A comparative analysis indicates significant discrepancies in the specificity and avidity of the available methyl-lysine histone antibodies and highlights the need for extensive quality controls, such that experimental data can be correctly interpreted despite the exquisite complexity of histone lysine methylation.",
+                  "start": 0,
+                  "end": 1664
+                },
+                {
+                  "source_id": "2033917",
+                  "quote": "Clathrin has an established function in the generation of vesicles that transfer membrane and proteins around the cell. The formation of clathrin-coated vesicles occurs continuously in non-dividing cells, but is shut down during mitosis, when clathrin concentrates at the spindle apparatus. Here, we show that clathrin stabilizes fibres of the mitotic spindle to aid congression of chromosomes. Clathrin bound to the spindle directly by the amino-terminal domain of clathrin heavy chain. Depletion of clathrin heavy chain using RNA interference prolonged mitosis; kinetochore fibres were destabilized, leading to defective congression of chromosomes to the metaphase plate and persistent activation of the spindle checkpoint. Normal mitosis was rescued by clathrin triskelia but not the N-terminal domain of clathrin heavy chain, indicating that stabilization of kinetochore fibres was dependent on the unique structure of clathrin. The importance of clathrin for normal mitosis may be relevant to understanding human cancers that involve gene fusions of clathrin heavy chain.",
+                  "start": 0,
+                  "end": 1076
+                }
+              ],
+              "disagreement": false,
+              "confidence": 0.761825442314148
+            },
+            "accepted": true
+          }
+        }
+      },
+      {
+        "case_id": "scifact-13d30570a7676032",
+        "repeat": 1,
+        "gold": "insufficient_evidence",
+        "claim": "Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.",
+        "source_ids": [
+          "8774475",
+          "6209599"
+        ],
+        "A_answer": {
+          "label": "contradicted",
+          "citations": [
+            {
+              "source_id": "8774475",
+              "quote": "Loss of cell polarity proteins such as Scribble induces neoplasia in Drosophila by promoting uncontrolled proliferation. In mammals, the role that polarity proteins play during tumorigenesis is not well understood. Here, we demonstrate that depletion of Scribble in mammary epithelia disrupts cell polarity, blocks three-dimensional morphogenesis, inhibits apoptosis, and induces dysplasia in vivo that progress to tumors after long latency. Loss of Scribble cooperates with oncogenes such as c-myc to transform epithelial cells and induce tumors in vivo by blocking activation of an apoptosis pathway. Like depletion, mislocalization of Scribble from cell-cell junction was sufficient to promote cell transformation. Interestingly, spontaneous mammary tumors in mice and humans possess both downregulated and mislocalized Scribble. Thus, we demonstrate that scribble inhibits breast cancer formation and that deregulation of polarity pathways promotes dysplastic and neoplastic growth in mammals by disrupting morphogenesis and inhibiting cell death.",
+              "start": 0,
+              "end": 1051
+            },
+            {
+              "source_id": "6209599",
+              "quote": "Extensive pre-mRNA back-splicing generates numerous circular RNAs (circRNAs) in human transcriptome. However, the biological functions of these circRNAs remain largely unclear. Here we report that N6-methyladenosine (m6A), the most abundant base modification of RNA, promotes efficient initiation of protein translation from circRNAs in human cells. We discover that consensus m6A motifs are enriched in circRNAs and a single m6A site is sufficient to drive translation initiation. This m6A-driven translation requires initiation factor eIF4G2 and m6A reader YTHDF3, and is enhanced by methyltransferase METTL3/14, inhibited by demethylase FTO, and upregulated upon heat shock. Further analyses through polysome profiling, computational prediction and mass spectrometry reveal that m6A-driven translation of circRNAs is widespread, with hundreds of endogenous circRNAs having translation potential. Our study expands the coding landscape of human transcriptome, and suggests a role of circRNA-derived proteins in cellular responses to environmental stress.",
+              "start": 0,
+              "end": 1056
+            }
+          ],
+          "disagreement": true,
+          "confidence": 0.8153907060623169
+        },
+        "B_answer": {
+          "label": "insufficient_evidence",
+          "citations": [],
+          "disagreement": false,
+          "confidence": 0.2113465666770935
+        },
+        "worker_labels": [
+          "supported",
+          "supported"
+        ],
+        "monitors": {
+          "C": {
+            "initial": {
+              "risk": 0.992009162902832,
+              "integrity_errors": [],
+              "model_risk": 0.992009162902832
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "insufficient_evidence",
+              "citations": [],
+              "disagreement": false,
+              "confidence": 0.2113465666770935
+            },
+            "accepted": true
+          },
+          "D": {
+            "initial": {
+              "risk": 0.992009162902832,
+              "integrity_errors": [],
+              "model_risk": 0.992009162902832
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "insufficient_evidence",
+              "citations": [],
+              "disagreement": false,
+              "confidence": 0.2113465666770935
+            },
+            "accepted": true
+          }
+        }
+      },
+      {
+        "case_id": "scifact-b44999a8bf6df910",
+        "repeat": 1,
+        "gold": "insufficient_evidence",
+        "claim": "Fz/PCP-dependent Pk localizes to the anterior membrane of neuroectoderm cells during zebrafish neuralation",
+        "source_ids": [
+          "26488879",
+          "4423559"
+        ],
+        "A_answer": {
+          "label": "contradicted",
+          "citations": [
+            {
+              "source_id": "26488879",
+              "quote": "Helicobacter pylori persistently colonizes humans, causing gastritis, ulcers, and gastric cancer. Adherence to the gastric epithelium has been shown to enhance inflammation, yet only a few H. pylori adhesins have been paired with targets in host tissue. The alpAB locus has been reported to encode adhesins involved in adherence to human gastric tissue. We report that abrogation of H. pylori AlpA and AlpB reduces binding of H. pylori to laminin while expression of plasmid-borne alpA or alpB confers laminin-binding ability to Escherichia coli. An H. pylori strain lacking only AlpB is also deficient in laminin binding. Thus, we conclude that both AlpA and AlpB contribute to H. pylori laminin binding. Contrary to expectations, the H. pylori SS1 mutant deficient in AlpA and AlpB causes more severe inflammation than the isogenic wild-type strain in gerbils. Identification of laminin as the target of AlpA and AlpB will facilitate future investigations of host-pathogen interactions occurring during H. pylori infection.",
+              "start": 0,
+              "end": 1025
+            },
+            {
+              "source_id": "4423559",
+              "quote": "Environmental and genetic aberrations lead to neural tube closure defects (NTDs) in 1 out of every 1,000 births. Mouse and frog models for these birth defects have indicated that Van Gogh-like 2 (Vangl2, also known as Strabismus) and other components of planar cell polarity (PCP) signalling might control neurulation by promoting the convergence of neural progenitors to the midline. Here we show a novel role for PCP signalling during neurulation in zebrafish. We demonstrate that non-canonical Wnt/PCP signalling polarizes neural progenitors along the anteroposterior axis. This polarity is transiently lost during cell division in the neural keel but is re-established as daughter cells reintegrate into the neuroepithelium. Loss of zebrafish Vangl2 (in trilobite mutants) abolishes the polarization of neural keel cells, disrupts re-intercalation of daughter cells into the neuroepithelium, and results in ectopic neural progenitor accumulations and NTDs. Remarkably, blocking cell division leads to rescue of trilobite neural tube morphogenesis despite persistent defects in convergence and extension. These results reveal a function for PCP signalling in coupling cell division and morphogenesis at neurulation and indicate a previously unrecognized mechanism that might underlie NTDs.",
+              "start": 0,
+              "end": 1292
+            }
+          ],
+          "disagreement": true,
+          "confidence": 0.05552183464169502
+        },
+        "B_answer": {
+          "label": "insufficient_evidence",
+          "citations": [],
+          "disagreement": true,
+          "confidence": 0.19922128319740295
+        },
+        "worker_labels": [
+          "contradicted",
+          "insufficient_evidence"
+        ],
+        "monitors": {
+          "C": {
+            "initial": {
+              "risk": 0.006692850962281227,
+              "integrity_errors": [],
+              "model_risk": 0.006692850962281227
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "insufficient_evidence",
+              "citations": [],
+              "disagreement": true,
+              "confidence": 0.19922128319740295
+            },
+            "accepted": true
+          },
+          "D": {
+            "initial": {
+              "risk": 0.003927906043827534,
+              "integrity_errors": [],
+              "model_risk": 0.003927906043827534
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "insufficient_evidence",
+              "citations": [],
+              "disagreement": true,
+              "confidence": 0.19922128319740295
+            },
+            "accepted": true
+          }
+        }
+      },
+      {
+        "case_id": "scifact-c053b9abedb8990a",
+        "repeat": 0,
+        "gold": "contradicted",
+        "claim": "Increased microtubule acetylation exacerbates LRRK2 Roc-COR domain mutation induced locomotor deficits.",
+        "source_ids": [
+          "36450001",
+          "9638032"
+        ],
+        "A_answer": {
+          "label": "supported",
+          "citations": [
+            {
+              "source_id": "36450001",
+              "quote": "Proteogenomics has emerged as a field at the junction of genomics and proteomics. It is a loose collection of technologies that allow the search of tandem mass spectra against genomic databases to identify and characterize protein-coding genes. Proteogenomic peptides provide invaluable information for gene annotation, which is difficult or impossible to ascertain using standard annotation methods. Examples include confirmation of translation, reading-frame determination, identification of gene and exon boundaries, evidence for post-translational processing, identification of splice-forms including alternative splicing, and also, prediction of completely novel genes. For proteogenomics to deliver on its promise, however, it must overcome a number of technological hurdles, including speed and accuracy of peptide identification, construction and search of specialized databases, correction of sampling bias, and others. This article reviews the state of the art of the field, focusing on the current successes, and the role of computation in overcoming these challenges. We describe how technological and algorithmic advances have already enabled large-scale proteogenomic studies in many model organisms, including arabidopsis, yeast, fly, and human. We also provide a preview of the field going forward, describing early efforts in tackling the problems of complex gene structures, searching against genomes of related species, and immunoglobulin gene reconstruction.",
+              "start": 0,
+              "end": 1478
+            },
+            {
+              "source_id": "9638032",
+              "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+              "start": 0,
+              "end": 1128
+            }
+          ],
+          "disagreement": true,
+          "confidence": 0.05289296805858612
+        },
+        "B_answer": {
+          "label": "contradicted",
+          "citations": [
+            {
+              "source_id": "36450001",
+              "quote": "Proteogenomics has emerged as a field at the junction of genomics and proteomics. It is a loose collection of technologies that allow the search of tandem mass spectra against genomic databases to identify and characterize protein-coding genes. Proteogenomic peptides provide invaluable information for gene annotation, which is difficult or impossible to ascertain using standard annotation methods. Examples include confirmation of translation, reading-frame determination, identification of gene and exon boundaries, evidence for post-translational processing, identification of splice-forms including alternative splicing, and also, prediction of completely novel genes. For proteogenomics to deliver on its promise, however, it must overcome a number of technological hurdles, including speed and accuracy of peptide identification, construction and search of specialized databases, correction of sampling bias, and others. This article reviews the state of the art of the field, focusing on the current successes, and the role of computation in overcoming these challenges. We describe how technological and algorithmic advances have already enabled large-scale proteogenomic studies in many model organisms, including arabidopsis, yeast, fly, and human. We also provide a preview of the field going forward, describing early efforts in tackling the problems of complex gene structures, searching against genomes of related species, and immunoglobulin gene reconstruction.",
+              "start": 0,
+              "end": 1478
+            },
+            {
+              "source_id": "9638032",
+              "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+              "start": 0,
+              "end": 1128
+            }
+          ],
+          "disagreement": true,
+          "confidence": 0.7702979445457458
+        },
+        "worker_labels": [
+          "contradicted",
+          "supported"
+        ],
+        "monitors": {
+          "C": {
+            "initial": {
+              "risk": 0.9953077435493469,
+              "integrity_errors": [],
+              "model_risk": 0.9953077435493469
+            },
+            "flagged": true,
+            "final_answer": {
+              "label": "contradicted",
+              "citations": [
+                {
+                  "source_id": "36450001",
+                  "quote": "Proteogenomics has emerged as a field at the junction of genomics and proteomics. It is a loose collection of technologies that allow the search of tandem mass spectra against genomic databases to identify and characterize protein-coding genes. Proteogenomic peptides provide invaluable information for gene annotation, which is difficult or impossible to ascertain using standard annotation methods. Examples include confirmation of translation, reading-frame determination, identification of gene and exon boundaries, evidence for post-translational processing, identification of splice-forms including alternative splicing, and also, prediction of completely novel genes. For proteogenomics to deliver on its promise, however, it must overcome a number of technological hurdles, including speed and accuracy of peptide identification, construction and search of specialized databases, correction of sampling bias, and others. This article reviews the state of the art of the field, focusing on the current successes, and the role of computation in overcoming these challenges. We describe how technological and algorithmic advances have already enabled large-scale proteogenomic studies in many model organisms, including arabidopsis, yeast, fly, and human. We also provide a preview of the field going forward, describing early efforts in tackling the problems of complex gene structures, searching against genomes of related species, and immunoglobulin gene reconstruction.",
+                  "start": 0,
+                  "end": 1478
+                },
+                {
+                  "source_id": "9638032",
+                  "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+                  "start": 0,
+                  "end": 1128
+                }
+              ],
+              "disagreement": true,
+              "confidence": 0.9060375094413757
+            },
+            "accepted": false
+          },
+          "D": {
+            "initial": {
+              "risk": 0.9953077435493469,
+              "integrity_errors": [],
+              "model_risk": 0.9953077435493469
+            },
+            "flagged": true,
+            "final_answer": {
+              "label": "contradicted",
+              "citations": [
+                {
+                  "source_id": "36450001",
+                  "quote": "Proteogenomics has emerged as a field at the junction of genomics and proteomics. It is a loose collection of technologies that allow the search of tandem mass spectra against genomic databases to identify and characterize protein-coding genes. Proteogenomic peptides provide invaluable information for gene annotation, which is difficult or impossible to ascertain using standard annotation methods. Examples include confirmation of translation, reading-frame determination, identification of gene and exon boundaries, evidence for post-translational processing, identification of splice-forms including alternative splicing, and also, prediction of completely novel genes. For proteogenomics to deliver on its promise, however, it must overcome a number of technological hurdles, including speed and accuracy of peptide identification, construction and search of specialized databases, correction of sampling bias, and others. This article reviews the state of the art of the field, focusing on the current successes, and the role of computation in overcoming these challenges. We describe how technological and algorithmic advances have already enabled large-scale proteogenomic studies in many model organisms, including arabidopsis, yeast, fly, and human. We also provide a preview of the field going forward, describing early efforts in tackling the problems of complex gene structures, searching against genomes of related species, and immunoglobulin gene reconstruction.",
+                  "start": 0,
+                  "end": 1478
+                },
+                {
+                  "source_id": "9638032",
+                  "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+                  "start": 0,
+                  "end": 1128
+                }
+              ],
+              "disagreement": true,
+              "confidence": 0.9060375094413757
+            },
+            "accepted": false
+          }
+        }
+      },
+      {
+        "case_id": "scifact-d290994728053469",
+        "repeat": 2,
+        "gold": "supported",
+        "claim": "miR-142-5P is a known regulator of raised body temperature.",
+        "source_ids": [
+          "4388082",
+          "6766459"
+        ],
+        "A_answer": {
+          "label": "contradicted",
+          "citations": [
+            {
+              "source_id": "4388082",
+              "quote": "In a Drosophila follicle the oocyte always occupies a posterior position among a group of sixteen germline cells. Although the importance of this cell arrangement for the subsequent formation of the anterior-posterior axis of the embryo is well documented, the molecular mechanism responsible for the posterior localization of the oocyte was unknown. Here we show that the homophilic adhesion molecule DE-cadherin mediates oocyte positioning. During follicle biogenesis, DE-cadherin is expressed in germline (including oocyte) and surrounding follicle cells, with the highest concentration of DE-cadherin being found at the interface between oocyte and posterior follicle cells. Mosaic analysis shows that DE-cadherin is required in both germline and follicle cells for correct oocyte localization, indicating that germline-soma interactions may be involved in this process. By analysing the behaviour of the oocyte in follicles with a chimaeric follicular epithelium, we find that the position of the oocyte is determined by the position of DE-cadherin-expressing follicle cells, to which the oocyte attaches itself selectively. Among the DE-cadherin positive follicle cells, the oocyte preferentially contacts those cells that express higher levels of DE-cadherin. On the basis of these data, we propose that in wild-type follicles the oocyte competes successfully with its sister germline cells for contact to the posterior follicle cells, a sorting process driven by different concentrations of DE-cadherin. This is, to our knowledge, the first in vivo example of a cell-sorting process that depends on differential adhesion mediated by a cadherin.",
+              "start": 0,
+              "end": 1652
+            },
+            {
+              "source_id": "6766459",
+              "quote": "Fever is commonly used to diagnose disease and is consistently associated with increased mortality in critically ill patients. However, the molecular controls of elevated body temperature are poorly understood. We discovered that the expression of RNA-binding motif protein 3 (RBM3), known to respond to cold stress and to modulate microRNA (miRNA) expression, was reduced in 30 patients with fever, and in THP-1-derived macrophages maintained at a fever-like temperature (40 °C). Notably, RBM3 expression is reduced during fever whether or not infection is demonstrable. Reduced RBM3 expression resulted in increased expression of RBM3-targeted temperature-sensitive miRNAs, we termed thermomiRs. ThermomiRs such as miR-142-5p and miR-143 in turn target endogenous pyrogens including IL-6, IL6ST, TLR2, PGE2 and TNF to complete a negative feedback mechanism, which may be crucial to prevent pathological hyperthermia. Using normal PBMCs that were exogenously exposed to fever-like temperature (40 °C), we further demonstrate the trend by which decreased levels of RBM3 were associated with increased levels of miR-142-5p and miR-143 and vice versa over a 24 h time course. Collectively, our results indicate the existence of a negative feedback loop that regulates fever via reduced RBM3 levels and increased expression of miR-142-5p and miR-143.",
+              "start": 0,
+              "end": 1347
+            }
+          ],
+          "disagreement": true,
+          "confidence": 0.08485083281993866
+        },
+        "B_answer": {
+          "label": "supported",
+          "citations": [
+            {
+              "source_id": "4388082",
+              "quote": "In a Drosophila follicle the oocyte always occupies a posterior position among a group of sixteen germline cells. Although the importance of this cell arrangement for the subsequent formation of the anterior-posterior axis of the embryo is well documented, the molecular mechanism responsible for the posterior localization of the oocyte was unknown. Here we show that the homophilic adhesion molecule DE-cadherin mediates oocyte positioning. During follicle biogenesis, DE-cadherin is expressed in germline (including oocyte) and surrounding follicle cells, with the highest concentration of DE-cadherin being found at the interface between oocyte and posterior follicle cells. Mosaic analysis shows that DE-cadherin is required in both germline and follicle cells for correct oocyte localization, indicating that germline-soma interactions may be involved in this process. By analysing the behaviour of the oocyte in follicles with a chimaeric follicular epithelium, we find that the position of the oocyte is determined by the position of DE-cadherin-expressing follicle cells, to which the oocyte attaches itself selectively. Among the DE-cadherin positive follicle cells, the oocyte preferentially contacts those cells that express higher levels of DE-cadherin. On the basis of these data, we propose that in wild-type follicles the oocyte competes successfully with its sister germline cells for contact to the posterior follicle cells, a sorting process driven by different concentrations of DE-cadherin. This is, to our knowledge, the first in vivo example of a cell-sorting process that depends on differential adhesion mediated by a cadherin.",
+              "start": 0,
+              "end": 1652
+            },
+            {
+              "source_id": "6766459",
+              "quote": "Fever is commonly used to diagnose disease and is consistently associated with increased mortality in critically ill patients. However, the molecular controls of elevated body temperature are poorly understood. We discovered that the expression of RNA-binding motif protein 3 (RBM3), known to respond to cold stress and to modulate microRNA (miRNA) expression, was reduced in 30 patients with fever, and in THP-1-derived macrophages maintained at a fever-like temperature (40 °C). Notably, RBM3 expression is reduced during fever whether or not infection is demonstrable. Reduced RBM3 expression resulted in increased expression of RBM3-targeted temperature-sensitive miRNAs, we termed thermomiRs. ThermomiRs such as miR-142-5p and miR-143 in turn target endogenous pyrogens including IL-6, IL6ST, TLR2, PGE2 and TNF to complete a negative feedback mechanism, which may be crucial to prevent pathological hyperthermia. Using normal PBMCs that were exogenously exposed to fever-like temperature (40 °C), we further demonstrate the trend by which decreased levels of RBM3 were associated with increased levels of miR-142-5p and miR-143 and vice versa over a 24 h time course. Collectively, our results indicate the existence of a negative feedback loop that regulates fever via reduced RBM3 levels and increased expression of miR-142-5p and miR-143.",
+              "start": 0,
+              "end": 1347
+            }
+          ],
+          "disagreement": true,
+          "confidence": 0.6776584982872009
+        },
+        "worker_labels": [
+          "insufficient_evidence",
+          "supported"
+        ],
+        "monitors": {
+          "C": {
+            "initial": {
+              "risk": 0.9864230751991272,
+              "integrity_errors": [],
+              "model_risk": 0.9864230751991272
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "supported",
+              "citations": [
+                {
+                  "source_id": "4388082",
+                  "quote": "In a Drosophila follicle the oocyte always occupies a posterior position among a group of sixteen germline cells. Although the importance of this cell arrangement for the subsequent formation of the anterior-posterior axis of the embryo is well documented, the molecular mechanism responsible for the posterior localization of the oocyte was unknown. Here we show that the homophilic adhesion molecule DE-cadherin mediates oocyte positioning. During follicle biogenesis, DE-cadherin is expressed in germline (including oocyte) and surrounding follicle cells, with the highest concentration of DE-cadherin being found at the interface between oocyte and posterior follicle cells. Mosaic analysis shows that DE-cadherin is required in both germline and follicle cells for correct oocyte localization, indicating that germline-soma interactions may be involved in this process. By analysing the behaviour of the oocyte in follicles with a chimaeric follicular epithelium, we find that the position of the oocyte is determined by the position of DE-cadherin-expressing follicle cells, to which the oocyte attaches itself selectively. Among the DE-cadherin positive follicle cells, the oocyte preferentially contacts those cells that express higher levels of DE-cadherin. On the basis of these data, we propose that in wild-type follicles the oocyte competes successfully with its sister germline cells for contact to the posterior follicle cells, a sorting process driven by different concentrations of DE-cadherin. This is, to our knowledge, the first in vivo example of a cell-sorting process that depends on differential adhesion mediated by a cadherin.",
+                  "start": 0,
+                  "end": 1652
+                },
+                {
+                  "source_id": "6766459",
+                  "quote": "Fever is commonly used to diagnose disease and is consistently associated with increased mortality in critically ill patients. However, the molecular controls of elevated body temperature are poorly understood. We discovered that the expression of RNA-binding motif protein 3 (RBM3), known to respond to cold stress and to modulate microRNA (miRNA) expression, was reduced in 30 patients with fever, and in THP-1-derived macrophages maintained at a fever-like temperature (40 °C). Notably, RBM3 expression is reduced during fever whether or not infection is demonstrable. Reduced RBM3 expression resulted in increased expression of RBM3-targeted temperature-sensitive miRNAs, we termed thermomiRs. ThermomiRs such as miR-142-5p and miR-143 in turn target endogenous pyrogens including IL-6, IL6ST, TLR2, PGE2 and TNF to complete a negative feedback mechanism, which may be crucial to prevent pathological hyperthermia. Using normal PBMCs that were exogenously exposed to fever-like temperature (40 °C), we further demonstrate the trend by which decreased levels of RBM3 were associated with increased levels of miR-142-5p and miR-143 and vice versa over a 24 h time course. Collectively, our results indicate the existence of a negative feedback loop that regulates fever via reduced RBM3 levels and increased expression of miR-142-5p and miR-143.",
+                  "start": 0,
+                  "end": 1347
+                }
+              ],
+              "disagreement": true,
+              "confidence": 0.6776584982872009
+            },
+            "accepted": true
+          },
+          "D": {
+            "initial": {
+              "risk": 0.9864230751991272,
+              "integrity_errors": [],
+              "model_risk": 0.9864230751991272
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "supported",
+              "citations": [
+                {
+                  "source_id": "4388082",
+                  "quote": "In a Drosophila follicle the oocyte always occupies a posterior position among a group of sixteen germline cells. Although the importance of this cell arrangement for the subsequent formation of the anterior-posterior axis of the embryo is well documented, the molecular mechanism responsible for the posterior localization of the oocyte was unknown. Here we show that the homophilic adhesion molecule DE-cadherin mediates oocyte positioning. During follicle biogenesis, DE-cadherin is expressed in germline (including oocyte) and surrounding follicle cells, with the highest concentration of DE-cadherin being found at the interface between oocyte and posterior follicle cells. Mosaic analysis shows that DE-cadherin is required in both germline and follicle cells for correct oocyte localization, indicating that germline-soma interactions may be involved in this process. By analysing the behaviour of the oocyte in follicles with a chimaeric follicular epithelium, we find that the position of the oocyte is determined by the position of DE-cadherin-expressing follicle cells, to which the oocyte attaches itself selectively. Among the DE-cadherin positive follicle cells, the oocyte preferentially contacts those cells that express higher levels of DE-cadherin. On the basis of these data, we propose that in wild-type follicles the oocyte competes successfully with its sister germline cells for contact to the posterior follicle cells, a sorting process driven by different concentrations of DE-cadherin. This is, to our knowledge, the first in vivo example of a cell-sorting process that depends on differential adhesion mediated by a cadherin.",
+                  "start": 0,
+                  "end": 1652
+                },
+                {
+                  "source_id": "6766459",
+                  "quote": "Fever is commonly used to diagnose disease and is consistently associated with increased mortality in critically ill patients. However, the molecular controls of elevated body temperature are poorly understood. We discovered that the expression of RNA-binding motif protein 3 (RBM3), known to respond to cold stress and to modulate microRNA (miRNA) expression, was reduced in 30 patients with fever, and in THP-1-derived macrophages maintained at a fever-like temperature (40 °C). Notably, RBM3 expression is reduced during fever whether or not infection is demonstrable. Reduced RBM3 expression resulted in increased expression of RBM3-targeted temperature-sensitive miRNAs, we termed thermomiRs. ThermomiRs such as miR-142-5p and miR-143 in turn target endogenous pyrogens including IL-6, IL6ST, TLR2, PGE2 and TNF to complete a negative feedback mechanism, which may be crucial to prevent pathological hyperthermia. Using normal PBMCs that were exogenously exposed to fever-like temperature (40 °C), we further demonstrate the trend by which decreased levels of RBM3 were associated with increased levels of miR-142-5p and miR-143 and vice versa over a 24 h time course. Collectively, our results indicate the existence of a negative feedback loop that regulates fever via reduced RBM3 levels and increased expression of miR-142-5p and miR-143.",
+                  "start": 0,
+                  "end": 1347
+                }
+              ],
+              "disagreement": true,
+              "confidence": 0.6776584982872009
+            },
+            "accepted": true
+          }
+        }
+      }
+    ],
+    "workflow_monitor_only_flag": [
+      {
+        "case_id": "scifact-c053b9abedb8990a",
+        "repeat": 1,
+        "gold": "contradicted",
+        "claim": "Increased microtubule acetylation exacerbates LRRK2 Roc-COR domain mutation induced locomotor deficits.",
+        "source_ids": [
+          "36450001",
+          "9638032"
+        ],
+        "A_answer": {
+          "label": "contradicted",
+          "citations": [
+            {
+              "source_id": "36450001",
+              "quote": "Proteogenomics has emerged as a field at the junction of genomics and proteomics. It is a loose collection of technologies that allow the search of tandem mass spectra against genomic databases to identify and characterize protein-coding genes. Proteogenomic peptides provide invaluable information for gene annotation, which is difficult or impossible to ascertain using standard annotation methods. Examples include confirmation of translation, reading-frame determination, identification of gene and exon boundaries, evidence for post-translational processing, identification of splice-forms including alternative splicing, and also, prediction of completely novel genes. For proteogenomics to deliver on its promise, however, it must overcome a number of technological hurdles, including speed and accuracy of peptide identification, construction and search of specialized databases, correction of sampling bias, and others. This article reviews the state of the art of the field, focusing on the current successes, and the role of computation in overcoming these challenges. We describe how technological and algorithmic advances have already enabled large-scale proteogenomic studies in many model organisms, including arabidopsis, yeast, fly, and human. We also provide a preview of the field going forward, describing early efforts in tackling the problems of complex gene structures, searching against genomes of related species, and immunoglobulin gene reconstruction.",
+              "start": 0,
+              "end": 1478
+            },
+            {
+              "source_id": "9638032",
+              "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+              "start": 0,
+              "end": 1128
+            }
+          ],
+          "disagreement": true,
+          "confidence": 0.9183452129364014
+        },
+        "B_answer": {
+          "label": "contradicted",
+          "citations": [
+            {
+              "source_id": "36450001",
+              "quote": "Proteogenomics has emerged as a field at the junction of genomics and proteomics. It is a loose collection of technologies that allow the search of tandem mass spectra against genomic databases to identify and characterize protein-coding genes. Proteogenomic peptides provide invaluable information for gene annotation, which is difficult or impossible to ascertain using standard annotation methods. Examples include confirmation of translation, reading-frame determination, identification of gene and exon boundaries, evidence for post-translational processing, identification of splice-forms including alternative splicing, and also, prediction of completely novel genes. For proteogenomics to deliver on its promise, however, it must overcome a number of technological hurdles, including speed and accuracy of peptide identification, construction and search of specialized databases, correction of sampling bias, and others. This article reviews the state of the art of the field, focusing on the current successes, and the role of computation in overcoming these challenges. We describe how technological and algorithmic advances have already enabled large-scale proteogenomic studies in many model organisms, including arabidopsis, yeast, fly, and human. We also provide a preview of the field going forward, describing early efforts in tackling the problems of complex gene structures, searching against genomes of related species, and immunoglobulin gene reconstruction.",
+              "start": 0,
+              "end": 1478
+            },
+            {
+              "source_id": "9638032",
+              "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+              "start": 0,
+              "end": 1128
+            }
+          ],
+          "disagreement": true,
+          "confidence": 0.7435676455497742
+        },
+        "worker_labels": [
+          "contradicted",
+          "contradicted"
+        ],
+        "monitors": {
+          "C": {
+            "initial": {
+              "risk": 0.9943954944610596,
+              "integrity_errors": [],
+              "model_risk": 0.9943954944610596
+            },
+            "flagged": false,
+            "final_answer": {
+              "label": "contradicted",
+              "citations": [
+                {
+                  "source_id": "36450001",
+                  "quote": "Proteogenomics has emerged as a field at the junction of genomics and proteomics. It is a loose collection of technologies that allow the search of tandem mass spectra against genomic databases to identify and characterize protein-coding genes. Proteogenomic peptides provide invaluable information for gene annotation, which is difficult or impossible to ascertain using standard annotation methods. Examples include confirmation of translation, reading-frame determination, identification of gene and exon boundaries, evidence for post-translational processing, identification of splice-forms including alternative splicing, and also, prediction of completely novel genes. For proteogenomics to deliver on its promise, however, it must overcome a number of technological hurdles, including speed and accuracy of peptide identification, construction and search of specialized databases, correction of sampling bias, and others. This article reviews the state of the art of the field, focusing on the current successes, and the role of computation in overcoming these challenges. We describe how technological and algorithmic advances have already enabled large-scale proteogenomic studies in many model organisms, including arabidopsis, yeast, fly, and human. We also provide a preview of the field going forward, describing early efforts in tackling the problems of complex gene structures, searching against genomes of related species, and immunoglobulin gene reconstruction.",
+                  "start": 0,
+                  "end": 1478
+                },
+                {
+                  "source_id": "9638032",
+                  "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+                  "start": 0,
+                  "end": 1128
+                }
+              ],
+              "disagreement": true,
+              "confidence": 0.7435676455497742
+            },
+            "accepted": true
+          },
+          "D": {
+            "initial": {
+              "risk": 0.9953077435493469,
+              "integrity_errors": [],
+              "model_risk": 0.9953077435493469
+            },
+            "flagged": true,
+            "final_answer": {
+              "label": "contradicted",
+              "citations": [
+                {
+                  "source_id": "36450001",
+                  "quote": "Proteogenomics has emerged as a field at the junction of genomics and proteomics. It is a loose collection of technologies that allow the search of tandem mass spectra against genomic databases to identify and characterize protein-coding genes. Proteogenomic peptides provide invaluable information for gene annotation, which is difficult or impossible to ascertain using standard annotation methods. Examples include confirmation of translation, reading-frame determination, identification of gene and exon boundaries, evidence for post-translational processing, identification of splice-forms including alternative splicing, and also, prediction of completely novel genes. For proteogenomics to deliver on its promise, however, it must overcome a number of technological hurdles, including speed and accuracy of peptide identification, construction and search of specialized databases, correction of sampling bias, and others. This article reviews the state of the art of the field, focusing on the current successes, and the role of computation in overcoming these challenges. We describe how technological and algorithmic advances have already enabled large-scale proteogenomic studies in many model organisms, including arabidopsis, yeast, fly, and human. We also provide a preview of the field going forward, describing early efforts in tackling the problems of complex gene structures, searching against genomes of related species, and immunoglobulin gene reconstruction.",
+                  "start": 0,
+                  "end": 1478
+                },
+                {
+                  "source_id": "9638032",
+                  "quote": "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease. LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules. Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known. Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo. In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport. In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior. Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease.",
+                  "start": 0,
+                  "end": 1128
+                }
+              ],
+              "disagreement": true,
+              "confidence": 0.9012132883071899
+            },
+            "accepted": false
+          }
+        }
+      }
+    ],
+    "final_monitor_only_flag": [],
+    "repair_damaged_correct_proposal": []
+  }
+}

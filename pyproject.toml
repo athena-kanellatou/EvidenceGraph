@@ -21,9 +21,13 @@ viz = ["matplotlib>=3.9,<4"]
 
 [project.scripts]
 evidencegraph = "agent.cli:main"
+evidencegraph-study = "study.run:main"
 
 [tool.setuptools.packages.find]
-include = ["agent*", "training*", "evaluation*"]
+include = ["agent*", "training*", "evaluation*", "study*"]
+
+[tool.setuptools.package-data]
+study = ["prompts/*.txt"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
